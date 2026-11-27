@@ -2,11 +2,14 @@ import { History, ShieldCheck, Lock } from 'lucide-react';
 import { Card, Badge } from './ui';
 import { FIELD_LABELS, displayField, fmtDateTime, REPORT_STATUS } from '../utils/format';
 
-const KEYS = ['arrivalTime', 'accreditationStatus', 'votingStatus', 'materialsStatus', 'materialsNotes', 'observations', 'comments'];
+const LEGACY_KEYS = ['accreditationStatus', 'votingStatus', 'materialsStatus', 'materialsNotes', 'comments'];
+const SHEET_KEYS = ['arrivalTime', 'inecOfficialsCount', 'apcAgentPresent', 'bvasPerformance', 'accreditationChallenges', 'transmission', 'votingSmoothness', 'votersPresent', 'observations'];
 
 /** Side-by-side original submission vs current values; amended fields highlighted. */
 export function OriginalVsCurrent({ report }) {
   const original = report.original || {};
+  // Sheet fields always; earlier-format fields only when the report contains them.
+  const KEYS = [...SHEET_KEYS, ...LEGACY_KEYS.filter((k) => report[k] != null && report[k] !== '' || (original[k] != null && original[k] !== ''))];
   return (
     <div className="overflow-hidden rounded-lg border border-line">
       <table className="w-full text-sm">

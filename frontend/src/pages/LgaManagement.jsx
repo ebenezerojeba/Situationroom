@@ -6,6 +6,7 @@ import { useApi, useAction } from '../hooks/useApi';
 import { api } from '../services/api';
 import { Card, PageHeader, ErrorState, Spinner, Table, ProgressBar, Modal, Button, Field, Input, Select, Mono, Notice, SearchInput, Badge } from '../components/ui';
 import { fmtNum, fmtPct } from '../utils/format';
+import PrintSheetsButton from '../components/PrintSheetsButton';
 
 export default function LgaManagement() {
   const { eventId } = useApp();
@@ -30,7 +31,7 @@ export default function LgaManagement() {
         subtitle={`Lagos State → ${data.items.length} Local Government Areas → ${fmtNum(totals.wards)} wards → ${fmtNum(totals.pus)} polling units.`}
       />
       <Notice tone="slate" className="mb-5" icon={MapPin}>
-        The 20 statutory LGAs are fixed. Platform codes are internal references (not INEC codes). Map reference points are approximate unless marked verified. Wards and polling units are managed under Ward Management and the Polling Unit Directory, or imported from verified datasets in System Settings.
+        The 20 statutory LGAs are fixed. INEC codes (24-01 to 24-20) follow the INEC delimitation; short platform codes are internal references. Map reference points are approximate unless marked verified. Wards and polling units are managed under Ward Management and the Polling Unit Directory, or imported from verified datasets in System Settings.
       </Notice>
       <div className="grid gap-5 xl:grid-cols-[1.6fr_1fr]">
         <Card title="Local Government Areas" icon={Landmark} bodyClass="p-0" actions={<SearchInput value={q} onChange={setQ} placeholder="Filter LGAs…" className="w-48" />}>
@@ -41,6 +42,7 @@ export default function LgaManagement() {
             columns={[
               { label: 'LGA', render: (l) => <span className="font-semibold text-ink">{l.name}</span> },
               { label: 'Code', render: (l) => <Mono>{l.code}</Mono> },
+              { label: 'INEC code', render: (l) => <Mono>{l.inecCode || '—'}</Mono> },
               { label: 'Wards', key: 'wards', align: 'right' },
               { label: 'Polling units', align: 'right', render: (l) => fmtNum(l.stats?.pollingUnits) },
               { label: 'Agents', align: 'right', render: (l) => fmtNum(l.stats?.agents) },
@@ -61,7 +63,7 @@ export default function LgaManagement() {
             ]}
           />
         </Card>
-        <Card title={selected ? `${selected.name} LGA — wards` : 'LGA detail'} bodyClass="p-0">
+        <Card title={selected ? `${selected.name} LGA — wards` : 'LGA detail'} bodyClass="p-0" actions={selected && <PrintSheetsButton lga={selected._id} size="sm" label="Print LGA report sheets" />}>
           {!selected ? (
             <div className="p-6 text-sm text-muted">Select an LGA to view its wards and ward-level reporting coverage.</div>
           ) : detail.error ? (

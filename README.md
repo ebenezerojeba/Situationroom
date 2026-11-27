@@ -12,6 +12,10 @@ This is a full-stack MERN platform for election-day administrative monitoring ac
 - Executive analytics
 - Situation reports in PDF and CSV
 
+> **Real INEC polling units.** The platform ships with the INEC list for the *Mock Accreditation & Result Upload Exercise using BVAS* (Lagos, 28 Nov 2026): **245 wards and 488 polling units** with their INEC delimitation codes, loaded automatically on start. See [backend/data/inec-mock-bvas-data-quality.md](backend/data/inec-mock-bvas-data-quality.md) for the two source rows that were excluded and the ward-name variants that were resolved.
+>
+> **Monitor report sheet.** Field reports follow the *Polling Units Monitor's Report Sheet* (INEC officials' arrival and number, APC agent present, BVAS performance, challenges, transmission, voting smoothness, voters present, observations). Pre-filled printable sheets — one page per polling unit — can be printed per ward (Ward Management), per LGA (LGA Management) or blank (Polling Unit Directory); observers can print their own.
+
 > **Demonstration environment.** With `DEMO_MODE=true` the platform runs on clearly labelled, simulated data. Every page shows a **DEMONSTRATION ENVIRONMENT** label, and demo records are tagged `DEMO`. Generated reports carry a demonstration-data notice. No real party officials, members or operational records are represented.
 
 ---
@@ -144,10 +148,10 @@ The demo observer's polling unit is deliberately left without a report or incide
 
 The platform follows these rules throughout:
 
-- **No invented records.** Only the 20 statutory LGA names are built in.
-  - Platform LGA codes (`AGE`, `IKJ`, …) are internal references, not INEC codes.
-  - Wards and polling units in demo mode are clearly named `… Demo Ward 01` and `DEMO-IKJ-W01-PU001`.
-  - Real ward and polling-unit records must be imported from verified datasets.
+- **No invented records.** The 20 statutory LGAs are built in, with their INEC codes (`24-01` … `24-20`).
+  - Wards and polling units come from the INEC mock-BVAS list (`backend/data/`). Rows that conflicted in the source were excluded, not guessed.
+  - Further wards and polling units must be imported from verified datasets.
+  - Agents, reports and incidents in demo mode are simulated and tagged `DEMO`.
 - **No invented coordinates.**
   - LGA markers on the map use approximate LGA reference points, labelled as approximate.
   - Polling units appear on the map only when their coordinates are marked verified. All others are listed in the searchable directory.
@@ -181,7 +185,7 @@ The platform follows these rules throughout:
    mongodb+srv://user:pass@cluster.mongodb.net/apc_lagos_situation_room?retryWrites=true&w=majority
    ```
 
-5. Run `npm run seed` for demo data. For production, run `node src/seeders/run.js --lgas-only` from `/backend`, which loads only the 20 LGAs.
+5. Run `npm run seed` for demo data. For production, run `node src/seeders/run.js --geography` from `/backend`, which loads the 20 LGAs and the INEC wards and polling units. (The server also loads them automatically on start.)
 
 Mongoose creates all indexes on startup, including:
 
@@ -288,7 +292,10 @@ Assigned supervisors can always update incidents assigned to them.
    - `VITE_APP_NAME=APC Lagos Election Situation Room`
 3. [`frontend/vercel.json`](frontend/vercel.json) rewrites all routes to `index.html` for client-side routing.
 
-Render free instances sleep when idle. Open the API URL a minute before a live presentation.
+### Keeping the API warm, and CI
+
+- [`.github/workflows/keep-alive.yml`](.github/workflows/keep-alive.yml) pings `/api/health` every 10 minutes so the Render free instance does not sleep. If Render assigns a different URL, set the repository variable `API_HEALTH_URL`. One always-on free service uses about 730 of Render's 750 free monthly hours.
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs the full acceptance test against an in-memory database and builds the frontend on every push.
 
 ---
 

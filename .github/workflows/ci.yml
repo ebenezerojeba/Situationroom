@@ -1,0 +1,64 @@
+# Runs on every push and pull request: boots the API against an in-memory MongoDB with
+# demonstration data, runs the end-to-end acceptance test, and builds the frontend.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NODE_ENV: test
+      PORT: 5000
+      MONGODB_URI: memory
+      JWT_SECRET: ci-only-secret-0123456789abcdef0123456789abcdef
+      CLIENT_URL: http://localhost:5173
+      BCRYPT_SALT_ROUNDS: 10
+      DEMO_MODE: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            backend/package-lock.json
+            frontend/package-lock.json
+
+      - name: Install API dependencies
+        run: npm ci
+        working-directory: backend
+
+      - name: Start API (in-memory MongoDB, demo data)
+        working-directory: backend
+        run: |
+          node src/server.js > api.log 2>&1 &
+          for i in $(seq 1 90); do
+            curl -sf http://localhost:5000/api/health && break
+            sleep 2
+          done
+          curl -sf http://localhost:5000/api/health || (cat api.log; exit 1)
+
+      - name: End-to-end acceptance test
+        working-directory: backend
+        run: npm run test:e2e
+
+      - name: Show API log on failure
+        if: failure()
+        run: cat backend/api.log
+
+      - name: Build frontend
+        working-directory: frontend
+        env:
+          VITE_API_URL: https://example.invalid/api
+          VITE_SOCKET_URL: https://example.invalid
+        run: |
+          npm ci
+          npm run build

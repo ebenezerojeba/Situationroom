@@ -54,7 +54,7 @@ export async function workspace(req, res) {
     VerificationRecord.find({ report: report._id }).populate('reviewer', 'name role').sort({ createdAt: 1 }).lean(),
     FieldReport.find({ pollingUnit: report.pollingUnit._id, electionEvent: report.electionEvent, isFinal: true, _id: { $ne: report._id } })
       .populate('observer', 'fullName agentRef')
-      .select('reference status submittedAt accreditationStatus votingStatus materialsStatus observer')
+      .select('reference status submittedAt bvasPerformance transmission votersPresent observer')
       .lean(),
     Incident.find({ pollingUnit: report.pollingUnit._id, electionEvent: report.electionEvent })
       .select('reference title status priority category createdAt confirmation')

@@ -3,7 +3,7 @@ import { MapPin } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useApi } from '../hooks/useApi';
 import { Modal, Spinner, ErrorState, KeyValue, StatusBadge, Badge, Mono, DemoTag, Table, EmptyState } from './ui';
-import { PU_STATUS, REPORT_STATUS, INCIDENT_STATUS, PRIORITY, fmtDateTime, COMMENCEMENT, MATERIALS, CONFIRMATION } from '../utils/format';
+import { PU_STATUS, REPORT_STATUS, INCIDENT_STATUS, PRIORITY, fmtDateTime, BVAS, TRANSMISSION, CONFIRMATION } from '../utils/format';
 
 export function PuStatusBadge({ status }) {
   const s = PU_STATUS[status] || PU_STATUS.no_report;
@@ -62,8 +62,9 @@ export default function PollingUnitDetail({ id, onClose }) {
                   { label: 'Reference', render: (r) => <Link className="font-mono text-xs font-semibold text-brand-700 hover:underline" to={`/reports/${r._id}`}>{r.reference}</Link> },
                   { label: 'Observer', render: (r) => r.observer?.agentRef },
                   { label: 'Submitted', render: (r) => fmtDateTime(r.submittedAt) },
-                  { label: 'Accreditation', render: (r) => COMMENCEMENT[r.accreditationStatus] },
-                  { label: 'Materials', render: (r) => MATERIALS[r.materialsStatus] },
+                  { label: 'BVAS', render: (r) => BVAS[r.bvasPerformance] || '—' },
+                  { label: 'Transmission', render: (r) => TRANSMISSION[r.transmission] || '—' },
+                  { label: 'Voters', render: (r) => r.votersPresent ?? '—' },
                   { label: 'Status', render: (r) => <StatusBadge map={REPORT_STATUS} value={r.status} /> },
                 ]}
               />

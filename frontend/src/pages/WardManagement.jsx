@@ -8,6 +8,7 @@ import { api } from '../services/api';
 import { Card, PageHeader, ErrorState, Table, Pagination, Modal, Button, Field, Input, Select, Mono, SearchInput, DemoTag, Spinner } from '../components/ui';
 import { PuStatusBadge } from '../components/PollingUnitDetail';
 import PollingUnitDetail from '../components/PollingUnitDetail';
+import PrintSheetsButton from '../components/PrintSheetsButton';
 import { fmtDateTime } from '../utils/format';
 
 export default function WardManagement() {
@@ -40,7 +41,7 @@ export default function WardManagement() {
       <PageHeader
         eyebrow="Administrative structure"
         title="Ward Management"
-        subtitle="Wards under each Lagos LGA, with polling-unit counts and reporting status."
+        subtitle="Wards under each Lagos LGA, with polling-unit counts and reporting status. Print pre-filled monitor report sheets for any ward."
         actions={can('geo:manage') && <Button icon={Plus} onClick={() => setEditing({})}>Add ward</Button>}
       />
       <Card bodyClass="p-0">
@@ -61,6 +62,7 @@ export default function WardManagement() {
               { label: 'LGA', render: (w) => w.lga?.name },
               { label: 'Polling units', key: 'pollingUnits', align: 'right' },
               { label: 'Source', render: (w) => <span className="text-xs text-muted">{w.dataSource}</span> },
+              { label: 'Report sheets', render: (w) => <PrintSheetsButton ward={w._id} size="sm" label="Print" /> },
               ...(can('geo:manage')
                 ? [{
                     label: '',
@@ -123,7 +125,14 @@ function WardDetailModal({ ward, onClose }) {
   const { data, error } = useApi(ward ? `/wards/${ward._id}` : null, { event: eventId }, { enabled: !!ward, refreshOn: ['pu:status'] });
   return (
     <>
-      <Modal open={!!ward && !pu} onClose={onClose} size="lg" title={ward?.name} subtitle={`${ward?.code} · ${ward?.lga?.name} LGA`}>
+      <Modal
+        open={!!ward && !pu}
+        onClose={onClose}
+        size="lg"
+        title={ward?.name}
+        subtitle={`${ward?.code} · ${ward?.lga?.name} LGA`}
+        footer={ward && <PrintSheetsButton ward={ward._id} label={`Print report sheets for this ward (${data?.pollingUnits?.length ?? '…'})`} variant="primary" />}
+      >
         {error ? <ErrorState error={error} /> : !data ? <Spinner /> : (
           <div className="overflow-hidden rounded-lg border border-line">
             <Table

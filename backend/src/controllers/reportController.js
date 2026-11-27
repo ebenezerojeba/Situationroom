@@ -50,13 +50,16 @@ async function loadReport(req, id) {
 
 function validateForSubmission(data) {
   const missing = [];
-  if (!data.arrivalTime) missing.push('arrival time');
-  if (!data.accreditationStatus) missing.push('accreditation commencement status');
-  if (!data.votingStatus) missing.push('voting commencement status');
-  if (!data.materialsStatus) missing.push('availability of election materials');
+  if (!data.arrivalTime) missing.push('time of arrival of INEC officials');
+  if (data.inecOfficialsCount == null) missing.push('number of INEC officials');
+  if (!data.apcAgentPresent) missing.push('APC party agent present');
+  if (!data.bvasPerformance) missing.push('BVAS performance');
+  if (!data.transmission) missing.push('transmission');
+  if (!data.votingSmoothness) missing.push('how smooth voting was');
+  if (data.votersPresent == null) missing.push('number of voters present');
   if (missing.length) throw badRequest(`Complete the following before final submission: ${missing.join(', ')}`);
   if (data.arrivalTime && new Date(data.arrivalTime) > new Date(Date.now() + 5 * 60000)) {
-    throw badRequest('Arrival time cannot be in the future');
+    throw badRequest('Arrival time of INEC officials cannot be in the future');
   }
 }
 
@@ -274,10 +277,15 @@ export async function exportReports(req, res) {
     { label: 'PU Code', value: (r) => r.pollingUnit?.code },
     { label: 'Polling Unit', value: (r) => r.pollingUnit?.name },
     { label: 'Observer Ref', value: (r) => r.observer?.agentRef },
-    { label: 'Arrival', value: 'arrivalTime' },
-    { label: 'Accreditation', value: 'accreditationStatus' },
-    { label: 'Voting', value: 'votingStatus' },
-    { label: 'Materials', value: 'materialsStatus' },
+    { label: 'INEC Officials Arrival', value: 'arrivalTime' },
+    { label: 'INEC Officials (No.)', value: 'inecOfficialsCount' },
+    { label: 'APC Agent Present', value: 'apcAgentPresent' },
+    { label: 'BVAS Performance', value: 'bvasPerformance' },
+    { label: 'Accreditation Challenges', value: 'accreditationChallenges' },
+    { label: 'Transmission', value: 'transmission' },
+    { label: 'Voting Smoothness', value: 'votingSmoothness' },
+    { label: 'Voters Present', value: 'votersPresent' },
+    { label: 'Observations / Suggestions', value: 'observations' },
     { label: 'Submitted At', value: 'submittedAt' },
     { label: 'Verification Status', value: (r) => REPORT_STATUS_LABELS[r.status] },
     { label: 'Amendments', value: (r) => r.amendments?.length || 0 },

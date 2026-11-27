@@ -7,7 +7,7 @@ import { useApi, useAction } from '../hooks/useApi';
 import { api } from '../services/api';
 import { Card, PageHeader, ErrorState, Spinner, StatusBadge, Mono, DemoTag, Button, Tabs, Textarea, Checkbox, Pagination, EmptyState, KeyValue, Badge, cx } from '../components/ui';
 import { OriginalVsCurrent, AmendmentTrail, VerificationTrail } from '../components/ReportContent';
-import { REPORT_STATUS, INCIDENT_STATUS, fmtDateTime, timeAgo, COMMENCEMENT, MATERIALS } from '../utils/format';
+import { REPORT_STATUS, INCIDENT_STATUS, fmtDateTime, timeAgo, BVAS, TRANSMISSION } from '../utils/format';
 
 export default function VerificationCentre() {
   const { eventId, meta } = useApp();
@@ -162,7 +162,7 @@ function Workspace({ id, requireChecklist, onDone }) {
               {otherReports.map((o) => (
                 <li key={o._id} className="px-5 py-2 text-xs">
                   <div className="flex items-center justify-between"><Mono>{o.reference}</Mono><StatusBadge map={REPORT_STATUS} value={o.status} /></div>
-                  <div className="text-muted">{o.observer?.agentRef} · Accreditation {COMMENCEMENT[o.accreditationStatus]} · Materials {MATERIALS[o.materialsStatus]}</div>
+                  <div className="text-muted">{o.observer?.agentRef} · BVAS {BVAS[o.bvasPerformance] || '—'} · Transmission {TRANSMISSION[o.transmission] || '—'} · Voters {o.votersPresent ?? '—'}</div>
                 </li>
               ))}
             </ul>

@@ -192,6 +192,25 @@ export function renderSituationReportPdf(stream, sr) {
     { label: 'Wards', value: num(o.wards) },
   ]);
 
+  const m = s.monitorSheet;
+  if (m?.sheetReports) {
+    const pct = (obj, k) => {
+      const tot = Object.values(obj || {}).reduce((a, b) => a + b, 0);
+      return tot ? `${obj[k] || 0} (${Math.round(((obj[k] || 0) / tot) * 100)}%)` : '0';
+    };
+    sectionTitle(doc, "Monitor report sheet findings");
+    kpiGrid(doc, [
+      { label: 'BVAS performance: good', value: pct(m.bvasPerformance, 'good') },
+      { label: 'BVAS performance: poor', value: pct(m.bvasPerformance, 'poor'), accent: C.red },
+      { label: 'Transmission successful', value: pct(m.transmission, 'successful') },
+      { label: 'Transmission failed', value: pct(m.transmission, 'failed'), accent: C.red },
+      { label: 'Voting smooth / very smooth', value: String((m.votingSmoothness?.smooth || 0) + (m.votingSmoothness?.very_smooth || 0)) },
+      { label: 'APC party agent present', value: pct(m.apcAgentPresent, 'yes') },
+      { label: 'Voters present (total)', value: num(m.votersPresent) },
+      { label: 'Reports noting challenges', value: num(m.reportsWithChallenges), accent: C.gold },
+    ]);
+  }
+
   sectionTitle(doc, `${s.groupLabel || 'LGA'}-level reporting statistics`);
   table(doc, [
     { label: s.groupLabel || 'LGA', value: 'name', width: 2.2, bold: true },

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useAction } from '../hooks/useApi';
 import { api } from '../services/api';
 import { Modal, Button, Field, Textarea, Notice } from './ui';
-import ReportFields from './ReportFields';
+import ReportFields, { SHEET_KEYS, sheetPayload } from './ReportFields';
 
 /** Records a correction to a submitted report. The original submission is preserved. */
 export default function AmendModal({ report, onClose, onSaved }) {
@@ -12,20 +12,17 @@ export default function AmendModal({ report, onClose, onSaved }) {
 
   useEffect(() => {
     if (report) {
-      setValues({
-        arrivalTime: report.arrivalTime, accreditationStatus: report.accreditationStatus || '', votingStatus: report.votingStatus || '',
-        materialsStatus: report.materialsStatus || '', materialsNotes: report.materialsNotes || '', observations: report.observations || '', comments: report.comments || '',
-      });
+      setValues(Object.fromEntries(SHEET_KEYS.map((k) => [k, report[k] ?? (k === 'arrivalTime' ? null : '')])));
       setReason('');
     }
   }, [report]);
 
   const save = async () => {
     const changed = {};
-    for (const [k, v] of Object.entries(values)) {
+    for (const [k, v] of Object.entries(sheetPayload(values))) {
       const cur = report[k] ?? '';
       const norm = (x) => (k === 'arrivalTime' && x ? new Date(x).toISOString() : x ?? '');
-      if (norm(v) !== norm(cur)) changed[k] = k === 'arrivalTime' && v ? new Date(v).toISOString() : v;
+      if (String(norm(v) ?? '') !== String(norm(cur) ?? '')) changed[k] = k === 'arrivalTime' && v ? new Date(v).toISOString() : v;
     }
     await run(() => api.post(`/reports/${report._id}/amendments`, { reason, ...changed }), { success: 'Amendment recorded — report returned to review' });
     onSaved?.();
@@ -49,7 +46,7 @@ export default function AmendModal({ report, onClose, onSaved }) {
       <Notice className="mb-4">Recording an amendment returns the report to the verification queue for re-review.</Notice>
       <ReportFields values={values} onChange={setValues} />
       <Field label="Reason for amendment" required className="mt-4" hint="Minimum 5 characters">
-        <Textarea value={reason} onChange={(e) => setReason(e.target.value)} placeholder="e.g. Materials count corrected after recount" />
+        <Textarea value={reason} onChange={(e) => setReason(e.target.value)} placeholder="e.g. Transmission status confirmed with the presiding officer" />
       </Field>
     </Modal>
   );

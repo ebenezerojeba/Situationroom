@@ -152,11 +152,14 @@ async function main() {
     action: 'submit',
     clientSubmissionId,
     arrivalTime: new Date(Date.now() - 3600e3).toISOString(),
-    accreditationStatus: 'commenced_on_time',
-    votingStatus: 'commenced_on_time',
-    materialsStatus: 'complete',
+    inecOfficialsCount: 3,
+    apcAgentPresent: 'yes',
+    bvasPerformance: 'good',
+    accreditationChallenges: '',
+    transmission: 'successful',
+    votingSmoothness: 'smooth',
+    votersPresent: 42,
     observations: 'Process orderly. Officials present. (Acceptance test)',
-    comments: 'Submitted by automated acceptance test.',
   };
   const submitted = await patch(obs.token, `/reports/${draft.data._id}`, submitBody);
   check('report finally submitted', submitted.status === 200 && submitted.data.status === 'submitted', submitted.data);
@@ -186,7 +189,7 @@ async function main() {
   const queue = await get(vo.token, '/verification/queue?bucket=pending&limit=200');
   check('report is in verification queue', queue.data.items.some((r) => r._id === reportId) || queue.data.total > 0);
   const ws = await get(vo.token, `/verification/reports/${reportId}`);
-  check('verification workspace shows original submission', ws.status === 200 && ws.data.report.original?.materialsStatus === 'complete');
+  check('verification workspace shows original submission', ws.status === 200 && ws.data.report.original?.transmission === 'successful' && ws.data.report.original?.votersPresent === 42);
   check('automated checks show observer assignment and check-in', ws.data.automatedChecks.observerAssigned && ws.data.automatedChecks.observerCheckedIn);
   const start = await post(vo.token, `/verification/reports/${reportId}/start`);
   check('review started (Under Verification)', start.data.report?.status === 'under_verification', start.data);
@@ -206,10 +209,10 @@ async function main() {
   check('reviewer identity and timestamp recorded', decision.data.report?.verification?.reviewer?.name && decision.data.report?.verification?.decidedAt);
   const full = await get(sa.token, `/reports/${reportId}`);
   check('verification trail preserved (start + decision records)', full.data.verificationRecords.length >= 2);
-  const amend = await post(obs.token, `/reports/${reportId}/amendments`, { reason: 'Correcting materials status after recount', materialsStatus: 'partial' });
+  const amend = await post(obs.token, `/reports/${reportId}/amendments`, { reason: 'Transmission confirmed as delayed with presiding officer', transmission: 'delayed' });
   check('amendment recorded and report returned to review', amend.status === 200 && amend.data.status === 'awaiting_review' && amend.data.amendments.length === 1, amend.data);
   const afterAmend = await get(sa.token, `/reports/${reportId}`);
-  check('original submission preserved after amendment', afterAmend.data.original.materialsStatus === 'complete' && afterAmend.data.materialsStatus === 'partial');
+  check('original submission preserved after amendment', afterAmend.data.original.transmission === 'successful' && afterAmend.data.transmission === 'delayed');
   // Re-verify after amendment
   await post(vo.token, `/verification/reports/${reportId}/start`);
   await post(vo.token, `/verification/reports/${reportId}/decision`, {
@@ -304,6 +307,21 @@ async function main() {
   check('viewer cannot access agent contact records (403)', vAgents.status === 403);
   const stMember = await get((await login(ACC.state)).token, '/membership');
   check('state admin cannot access restricted membership register (403)', stMember.status === 403);
+
+  // Printable monitor report sheets
+  console.log('Printable report sheets');
+  const wardId = ikejaDetail.data.wards[0]._id;
+  const wardPdf = await get(sa.token, `/print/report-sheets?ward=${wardId}`);
+  check('ward report sheets PDF (one page per polling unit)', wardPdf.status === 200 && wardPdf.data.subarray(0, 4).toString() === '%PDF');
+  const blankPdf = await get(vw.token, '/print/report-sheets?blank=1');
+  check('blank report sheet available to read-only roles', blankPdf.status === 200);
+  const obsPdf = await get(obs.token, '/print/report-sheets');
+  check('observer can print their own polling unit sheet', obsPdf.status === 200 && obsPdf.data.subarray(0, 4).toString() === '%PDF');
+  const otherLga = lgas.data.items.find((l) => l.name === 'Surulere');
+  const lcOther = await get(lc.token, `/print/report-sheets?lga=${otherLga._id}`);
+  check('LGA coordinator cannot print another LGA (403)', lcOther.status === 403);
+  const an2 = await get(sa.token, '/analytics');
+  check('analytics summarises monitor sheet answers', an2.data.monitorSheet.sheetReports > 0 && an2.data.monitorSheet.bvasPerformance.good > 0);
 
   // Security spot checks
   console.log('Security checks');

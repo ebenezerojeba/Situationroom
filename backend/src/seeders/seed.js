@@ -250,8 +250,16 @@ export async function seedDemoData({ log = console.log } = {}) {
     else if (roll < 0.88) status = 'awaiting_review';
     else if (roll < 0.94) status = 'under_verification';
     else status = 'rejected';
+    const bvas = rand() < 0.72 ? 'good' : rand() < 0.75 ? 'fair' : 'poor';
     const content = {
       arrivalTime,
+      inecOfficialsCount: 2 + Math.floor(rand() * 3),
+      apcAgentPresent: rand() < 0.86 ? 'yes' : 'no',
+      bvasPerformance: bvas,
+      accreditationChallenges: bvas === 'good' ? '' : pick(['Fingerprint capture slow for some voters; facial capture used instead.', 'BVAS took several attempts to boot.', 'Intermittent network affected verification speed.']),
+      transmission: rand() < 0.8 ? 'successful' : rand() < 0.7 ? 'delayed' : 'failed',
+      votingSmoothness: rand() < 0.45 ? 'very_smooth' : rand() < 0.75 ? 'smooth' : rand() < 0.8 ? 'some_difficulties' : 'not_smooth',
+      votersPresent: 8 + Math.floor(rand() * 60),
       accreditationStatus: pick(commence),
       votingStatus: pick(commence),
       materialsStatus: pick(materials),
@@ -291,10 +299,10 @@ export async function seedDemoData({ log = console.log } = {}) {
   });
   // A few reports carry recorded amendments to demonstrate the correction trail.
   for (const d of reportDocs.filter((r) => r.status === 'awaiting_review').slice(0, 4)) {
-    const from = d.materialsStatus;
-    const to = from === 'complete' ? 'partial' : 'complete';
-    d.materialsStatus = to;
-    d.amendments = [{ by: simUser._id, byName: 'Simulated observer', at: new Date(d.submittedAt.getTime() + 20 * 60e3), reason: 'Materials count corrected after recount by observer.', changes: [{ field: 'materialsStatus', from, to }] }];
+    const from = d.transmission;
+    const to = from === 'successful' ? 'delayed' : 'successful';
+    d.transmission = to;
+    d.amendments = [{ by: simUser._id, byName: 'Simulated observer', at: new Date(d.submittedAt.getTime() + 20 * 60e3), reason: 'Transmission status confirmed with the presiding officer after initial report.', changes: [{ field: 'transmission', from, to }] }];
   }
   const reports = await FieldReport.insertMany(reportDocs, { timestamps: false });
   for (const r of reports) {

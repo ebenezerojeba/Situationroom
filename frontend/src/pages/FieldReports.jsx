@@ -6,7 +6,7 @@ import { useApi, useAction } from '../hooks/useApi';
 import { useLgaOptions, useWardOptions } from '../hooks/useGeoOptions';
 import { api } from '../services/api';
 import { Card, PageHeader, ErrorState, Table, Pagination, Button, Select, Mono, SearchInput, DemoTag, StatusBadge, Tabs, Input } from '../components/ui';
-import { REPORT_STATUS, COMMENCEMENT, MATERIALS, fmtDateTime } from '../utils/format';
+import { REPORT_STATUS, BVAS, TRANSMISSION, SMOOTHNESS, fmtDateTime } from '../utils/format';
 
 export default function FieldReports() {
   const { eventId, subscribe } = useApp();
@@ -63,8 +63,10 @@ export default function FieldReports() {
               { label: 'Polling unit', render: (r) => <span><Mono>{r.pollingUnit?.code}</Mono></span> },
               { label: 'LGA', render: (r) => r.lga?.name },
               { label: 'Observer', render: (r) => <Mono>{r.observer?.agentRef}</Mono> },
-              { label: 'Accreditation', render: (r) => <span className="text-xs">{COMMENCEMENT[r.accreditationStatus] || '—'}</span> },
-              { label: 'Materials', render: (r) => <span className="text-xs">{MATERIALS[r.materialsStatus] || '—'}</span> },
+              { label: 'BVAS', render: (r) => <span className="text-xs">{BVAS[r.bvasPerformance] || '—'}</span> },
+              { label: 'Transmission', render: (r) => <span className={r.transmission === 'failed' ? 'text-xs font-semibold text-red-700' : 'text-xs'}>{TRANSMISSION[r.transmission] || '—'}</span> },
+              { label: 'Voting', render: (r) => <span className="text-xs">{SMOOTHNESS[r.votingSmoothness] || '—'}</span> },
+              { label: 'Voters', align: 'right', render: (r) => r.votersPresent ?? '—' },
               { label: 'Submitted', render: (r) => fmtDateTime(r.submittedAt) },
               { label: 'Amended', align: 'right', render: (r) => (r.amendments?.length ? <span className="font-semibold text-gold-700">{r.amendments.length}</span> : '—') },
               { label: 'Verification', render: (r) => <StatusBadge map={REPORT_STATUS} value={r.status} /> },

@@ -1,7 +1,7 @@
 import { FieldReport, Incident, AuditLog } from '../models/index.js';
 import { scopeFilter } from '../middleware/scope.js';
 import {
-  resolveEvent, computeOverview, coverageBy, reportsOverTime, incidentBreakdown, checkInStats, isOid,
+  resolveEvent, computeOverview, coverageBy, reportsOverTime, incidentBreakdown, checkInStats, monitorSheetStats, isOid,
 } from '../services/stats.js';
 import { buildSnapshot, executiveSummary } from '../services/snapshot.js';
 import { renderSituationReportPdf } from '../services/pdf.js';
@@ -85,7 +85,7 @@ export async function analytics(req, res) {
   const { from, to } = parseRange(req.query);
   const lgaId = req.query.lga && isOid(req.query.lga) ? req.query.lga : scope.lga;
   if (scope.lga && lgaId && String(scope.lga) !== String(lgaId)) throw badRequest('LGA is outside your authorised scope');
-  const [stats, byLga, byWard, overTime, incidents, checkins, outstanding] = await Promise.all([
+  const [stats, byLga, byWard, overTime, incidents, checkins, outstanding, monitorSheet] = await Promise.all([
     computeOverview({ event, scope, from, to }),
     coverageBy({ event, scope, groupBy: 'lga', from, to }),
     lgaId || scope.ward ? coverageBy({ event, scope, groupBy: 'ward', lgaId, from, to }) : [],
@@ -93,8 +93,9 @@ export async function analytics(req, res) {
     incidentBreakdown({ event, scope, from, to }),
     checkInStats({ event, scope }),
     FieldReport.countDocuments({ electionEvent: event._id, isFinal: true, status: { $in: ['submitted', 'awaiting_review', 'under_verification'] }, ...scope }),
+    monitorSheetStats({ event, scope, from, to }),
   ]);
-  res.json({ event, range: { from, to }, stats, byLga, byWard, overTime, incidents, checkins, outstandingReports: outstanding });
+  res.json({ event, range: { from, to }, stats, byLga, byWard, overTime, incidents, checkins, outstandingReports: outstanding, monitorSheet });
 }
 
 export async function analyticsCsv(req, res) {

@@ -17,6 +17,7 @@ import * as sitreps from '../controllers/sitrepController.js';
 import * as users from '../controllers/userController.js';
 import * as imports from '../controllers/importController.js';
 import * as admin from '../controllers/adminController.js';
+import * as print from '../controllers/printController.js';
 
 const router = Router();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 10 * 1024 * 1024, files: 1 } });
@@ -134,6 +135,9 @@ router.get('/imports/:type/template', perm('geo:import', 'membership:import'), h
 router.post('/imports/:type', perm('geo:import', 'membership:import'), upload.single('file'), h(imports.runImport));
 router.get('/membership', perm('membership:view'), h(imports.listMembership));
 router.get('/membership/:id', perm('membership:view'), h(imports.revealMembership));
+
+// Printable monitor report sheets (scoped; observers get their own polling unit)
+router.get('/print/report-sheets', perm('geo:view'), h(print.reportSheets));
 
 // Demonstration environment
 router.post('/admin/demo/reset', perm('demo:reset'), h(admin.resetDemo));

@@ -1,5 +1,5 @@
 import { Incident, LGA, Ward, FieldReport } from '../models/index.js';
-import { computeOverview, coverageBy, incidentBreakdown, oid } from './stats.js';
+import { computeOverview, coverageBy, incidentBreakdown, monitorSheetStats, oid } from './stats.js';
 import { OPEN_INCIDENT_STATUSES, INCIDENT_CATEGORY_LABELS } from '../config/constants.js';
 
 const PRIORITY_RANK = { critical: 0, high: 1, medium: 2, low: 3 };
@@ -17,7 +17,7 @@ export async function buildSnapshot({ event, scope = {}, from, to }) {
   }
   const groupBy = effScope.lga || effScope.ward ? 'ward' : 'lga';
 
-  const [overview, rows, incidents, outstanding, demoCount] = await Promise.all([
+  const [overview, rows, incidents, outstanding, demoCount, monitorSheet] = await Promise.all([
     computeOverview({ event, scope: effScope, from, to }),
     coverageBy({ event, scope: effScope, groupBy, lgaId: effScope.lga, from, to }),
     incidentBreakdown({ event, scope: effScope, from, to }),
@@ -33,6 +33,7 @@ export async function buildSnapshot({ event, scope = {}, from, to }) {
       .select('reference title priority status confirmation pollingUnit lga createdAt isDemo')
       .lean(),
     FieldReport.countDocuments({ electionEvent: event._id, isDemo: true }),
+    monitorSheetStats({ event, scope: effScope, from, to }),
   ]);
 
   outstanding.sort((a, b) => PRIORITY_RANK[a.priority] - PRIORITY_RANK[b.priority] || new Date(a.createdAt) - new Date(b.createdAt));
@@ -48,6 +49,7 @@ export async function buildSnapshot({ event, scope = {}, from, to }) {
     overview,
     lgaRows: rows,
     incidents,
+    monitorSheet,
     outstanding: outstanding.slice(0, 40).map((i) => ({
       reference: i.reference,
       title: i.title,

@@ -5,11 +5,12 @@ import { useApp } from '../../context/AppContext';
 import { useApi, useAction } from '../../hooks/useApi';
 import { api } from '../../services/api';
 import { Card, Button, Spinner, ErrorState, StatusBadge, Mono, Notice, Badge } from '../../components/ui';
-import ReportFields from '../../components/ReportFields';
+import ReportFields, { EMPTY_SHEET, missingSheetFields, sheetPayload } from '../../components/ReportFields';
 import IncidentForm from '../../components/IncidentForm';
+import PrintSheetsButton from '../../components/PrintSheetsButton';
 import { REPORT_STATUS, fmtDateTime, timeAgo } from '../../utils/format';
 
-const EMPTY = { arrivalTime: null, accreditationStatus: '', votingStatus: '', materialsStatus: '', materialsNotes: '', observations: '', comments: '' };
+const EMPTY = EMPTY_SHEET;
 const DRAFT_KEY = 'apc_sr_field_draft';
 
 const newSubmissionId = () => (crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2, 12)}`);
@@ -51,14 +52,7 @@ export default function FieldPortal() {
     }
   }, [values, eventId]);
 
-  const missing = useMemo(() => {
-    const m = [];
-    if (!values.arrivalTime) m.push('arrival time');
-    if (!values.accreditationStatus) m.push('accreditation status');
-    if (!values.votingStatus) m.push('voting status');
-    if (!values.materialsStatus) m.push('materials availability');
-    return m;
-  }, [values]);
+  const missing = useMemo(() => missingSheetFields(values), [values]);
 
   if (error) return <ErrorState error={error} onRetry={reload} />;
   if (!data) return <Spinner label="Loading your assignment…" />;
@@ -66,7 +60,7 @@ export default function FieldPortal() {
   const pu = data.agent.pollingUnit;
   const closed = event?.status === 'closed';
 
-  const payload = (action) => ({ ...values, action, ...(action === 'submit' ? { clientSubmissionId: submissionId } : {}) });
+  const payload = (action) => ({ ...sheetPayload(values), action, ...(action === 'submit' ? { clientSubmissionId: submissionId } : {}) });
   const save = async (action) => {
     const body = payload(action);
     const res = await run(
@@ -136,7 +130,7 @@ export default function FieldPortal() {
           </Link>
         </Card>
       ) : (
-        <Card title="Polling-unit report" icon={FileText} subtitle={draft ? `Draft ${draft.reference} · saved ${timeAgo(draft.updatedAt)}` : 'Complete and submit once'}>
+        <Card title="Polling Units Monitor's Report Sheet" icon={FileText} subtitle={draft ? `Draft ${draft.reference} · saved ${timeAgo(draft.updatedAt)}` : 'Complete and submit once'}>
           {!data.checkedInAt && <Notice className="mb-4">Check in before submitting your report so the Situation Room can confirm your presence.</Notice>}
           <ReportFields values={values} onChange={setValues} disabled={closed} />
           <div className="mt-6 grid gap-2 sm:grid-cols-2">
@@ -156,7 +150,8 @@ export default function FieldPortal() {
             </p>
             <div className="mt-3 rounded-lg bg-slate-50 p-3 text-xs">
               <div><b>Polling unit:</b> {pu?.code}</div>
-              <div><b>Arrival:</b> {fmtDateTime(values.arrivalTime)}</div>
+              <div><b>INEC officials arrived:</b> {fmtDateTime(values.arrivalTime)}</div>
+              <div><b>Voters present:</b> {values.votersPresent}</div>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2">
               <Button variant="secondary" size="lg" onClick={() => setConfirming(false)} disabled={pending}>Go back</Button>
@@ -165,6 +160,11 @@ export default function FieldPortal() {
           </div>
         </div>
       )}
+
+      <Card title="Paper backup" icon={FileText}>
+        <p className="text-sm text-ink-soft">Print the monitor's report sheet for your polling unit to fill on paper if network is unavailable, then enter it here once connected.</p>
+        <PrintSheetsButton className="mt-3 w-full" size="lg" label="Print my report sheet" />
+      </Card>
 
       {/* Incident */}
       <Card title="Report an administrative incident" icon={AlertTriangle}>

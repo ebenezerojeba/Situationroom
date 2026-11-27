@@ -68,6 +68,12 @@ export const CONFIRMATION = {
   not_substantiated: { label: 'Not substantiated', tone: 'red' },
 };
 
+/* Polling Units Monitor's Report Sheet vocabularies */
+export const YES_NO = { yes: 'Yes', no: 'No' };
+export const BVAS = { good: 'Good', fair: 'Fair', poor: 'Poor', not_observed: 'Not observed' };
+export const TRANSMISSION = { successful: 'Successful', delayed: 'Delayed', failed: 'Failed', not_observed: 'Not observed' };
+export const SMOOTHNESS = { very_smooth: 'Very smooth', smooth: 'Smooth', some_difficulties: 'Some difficulties', not_smooth: 'Not smooth' };
+
 export const COMMENCEMENT = {
   commenced_on_time: 'Commenced on time',
   commenced_late: 'Commenced late',
@@ -91,12 +97,19 @@ export const INCIDENT_CATEGORY = {
 };
 
 export const FIELD_LABELS = {
-  arrivalTime: 'Arrival time',
+  arrivalTime: 'Time of arrival of INEC officials',
+  inecOfficialsCount: 'How many INEC officials',
+  apcAgentPresent: 'Is APC party agent present',
+  bvasPerformance: 'BVAS performance',
+  accreditationChallenges: 'Accreditation challenges (if any)',
+  transmission: 'Transmission',
+  votingSmoothness: 'How smooth (voting)',
+  votersPresent: 'How many voters present',
   accreditationStatus: 'Accreditation commencement',
   votingStatus: 'Voting commencement',
   materialsStatus: 'Election materials',
   materialsNotes: 'Materials notes',
-  observations: 'General administrative observations',
+  observations: 'Observations or suggestions',
   comments: 'Additional comments',
 };
 
@@ -105,6 +118,10 @@ export function displayField(field, value) {
   if (field === 'arrivalTime') return fmtDateTime(value);
   if (field === 'accreditationStatus' || field === 'votingStatus') return COMMENCEMENT[value] || value;
   if (field === 'materialsStatus') return MATERIALS[value] || value;
+  if (field === 'apcAgentPresent') return YES_NO[value] || value;
+  if (field === 'bvasPerformance') return BVAS[value] || value;
+  if (field === 'transmission') return TRANSMISSION[value] || value;
+  if (field === 'votingSmoothness') return SMOOTHNESS[value] || value;
   return String(value);
 }
 

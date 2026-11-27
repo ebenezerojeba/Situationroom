@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { ROLE_LIST } from '../config/roles.js';
 import {
-  COMMENCEMENT_STATUSES, MATERIAL_STATUSES, INCIDENT_CATEGORIES, INCIDENT_PRIORITIES, INCIDENT_STATUSES,
+  COMMENCEMENT_STATUSES, MATERIAL_STATUSES, INCIDENT_CATEGORIES, YES_NO, BVAS_PERFORMANCE, TRANSMISSION_STATUSES, VOTING_SMOOTHNESS, INCIDENT_PRIORITIES, INCIDENT_STATUSES,
 } from '../config/constants.js';
 
 const objectId = z.string().regex(/^[a-f\d]{24}$/i, 'must be a valid id');
@@ -71,8 +71,16 @@ export const agentUpdateSchema = agentSchema.partial();
 
 export const statusSchema = z.object({ status: z.enum(['active', 'inactive']) });
 
+const optInt = (max) => z.coerce.number().int().min(0).max(max).optional().nullable();
 const reportContent = {
   arrivalTime: optDate,
+  inecOfficialsCount: optInt(100),
+  apcAgentPresent: z.enum(YES_NO).optional().nullable(),
+  bvasPerformance: z.enum(BVAS_PERFORMANCE).optional().nullable(),
+  accreditationChallenges: optText(2000),
+  transmission: z.enum(TRANSMISSION_STATUSES).optional().nullable(),
+  votingSmoothness: z.enum(VOTING_SMOOTHNESS).optional().nullable(),
+  votersPresent: optInt(100000),
   accreditationStatus: z.enum(COMMENCEMENT_STATUSES).optional().nullable(),
   votingStatus: z.enum(COMMENCEMENT_STATUSES).optional().nullable(),
   materialsStatus: z.enum(MATERIAL_STATUSES).optional().nullable(),

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BarChart3, Download, FileDown, Filter, Radio, ShieldCheck, AlertTriangle, UserCheck, Clock, Map as MapIcon, Hourglass } from 'lucide-react';
+import { BarChart3, Download, FileDown, Filter, Radio, ShieldCheck, AlertTriangle, UserCheck, Clock, Map as MapIcon, Hourglass, ClipboardList } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useAuth } from '../context/AuthContext';
 import { useApi, useAction } from '../hooks/useApi';
@@ -7,7 +7,7 @@ import { useLgaOptions } from '../hooks/useGeoOptions';
 import { api } from '../services/api';
 import { Card, PageHeader, ErrorState, Spinner, Kpi, Table, Button, Field, Input, Select, ProgressBar, Notice } from '../components/ui';
 import { CoverageBars, ReportsOverTime, Donut, SimpleBars, CheckInLine, PALETTE } from '../components/charts';
-import { fmtNum, fmtPct, INCIDENT_CATEGORY, INCIDENT_STATUS, PRIORITY } from '../utils/format';
+import { fmtNum, fmtPct, INCIDENT_CATEGORY, INCIDENT_STATUS, PRIORITY, BVAS, TRANSMISSION, SMOOTHNESS } from '../utils/format';
 
 export default function Analytics() {
   const { eventId, meta } = useApp();
@@ -85,6 +85,8 @@ export default function Analytics() {
         <Kpi label="Avg. resolution" value={inc.avgResolutionMinutes != null ? `${inc.avgResolutionMinutes}m` : '—'} icon={Clock} tone="slate" sub={`${fmtNum(inc.resolvedCount)} resolved`} />
       </div>
 
+      <MonitorSheetFindings m={data.monitorSheet} />
+
       <div className="mb-5 grid gap-5 xl:grid-cols-[1.3fr_1fr]">
         <Card title="Reporting coverage by LGA" icon={Radio} actions={<Button size="sm" variant="ghost" icon={Download} onClick={() => exportCsv('lga')}>CSV</Button>}>
           <CoverageBars rows={data.byLga} height={Math.max(260, data.byLga.length * 22 + 60)} />
@@ -154,5 +156,42 @@ export default function Analytics() {
         />
       </Card>
     </div>
+  );
+}
+
+const TONES = {
+  bvas: { good: PALETTE.green, fair: PALETTE.gold, poor: PALETTE.red, not_observed: PALETTE.slate },
+  transmission: { successful: PALETTE.green, delayed: PALETTE.gold, failed: PALETTE.red, not_observed: PALETTE.slate },
+  smooth: { very_smooth: PALETTE.green, smooth: PALETTE.greenLight, some_difficulties: PALETTE.gold, not_smooth: PALETTE.red },
+};
+const toData = (counts = {}, labels, tones) => Object.entries(labels).map(([k, name]) => ({ name, value: counts[k] || 0, color: tones[k] })).filter((d) => d.value > 0);
+
+/** Aggregated answers from the Polling Units Monitor's Report Sheet. */
+function MonitorSheetFindings({ m }) {
+  if (!m) return null;
+  const agentTotal = (m.apcAgentPresent.yes || 0) + (m.apcAgentPresent.no || 0);
+  return (
+    <Card title="Monitor report sheet findings" icon={ClipboardList} subtitle={`From ${fmtNum(m.sheetReports)} report sheet(s) submitted — accreditation and voting`} className="mb-5">
+      <div className="mb-5 grid grid-cols-2 gap-3 md:grid-cols-4">
+        <Kpi label="APC party agent present" value={agentTotal ? fmtPct(((m.apcAgentPresent.yes || 0) / agentTotal) * 100) : '—'} sub={`${fmtNum(m.apcAgentPresent.yes || 0)} of ${fmtNum(agentTotal)} polling units`} />
+        <Kpi label="Voters present (total)" value={fmtNum(m.votersPresent)} tone="blue" />
+        <Kpi label="INEC officials recorded" value={fmtNum(m.inecOfficials)} tone="slate" />
+        <Kpi label="Reports noting challenges" value={fmtNum(m.reportsWithChallenges)} tone="gold" />
+      </div>
+      <div className="grid gap-6 lg:grid-cols-3">
+        <div>
+          <div className="mb-2 text-xs font-bold uppercase tracking-wide text-muted">BVAS performance</div>
+          <Donut data={toData(m.bvasPerformance, BVAS, TONES.bvas)} height={150} centerLabel="Reports" />
+        </div>
+        <div>
+          <div className="mb-2 text-xs font-bold uppercase tracking-wide text-muted">Transmission</div>
+          <Donut data={toData(m.transmission, TRANSMISSION, TONES.transmission)} height={150} centerLabel="Reports" />
+        </div>
+        <div>
+          <div className="mb-2 text-xs font-bold uppercase tracking-wide text-muted">Voting — how smooth</div>
+          <Donut data={toData(m.votingSmoothness, SMOOTHNESS, TONES.smooth)} height={150} centerLabel="Reports" />
+        </div>
+      </div>
+    </Card>
   );
 }

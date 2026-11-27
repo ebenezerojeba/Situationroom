@@ -1,8 +1,22 @@
 import mongoose from 'mongoose';
-import { REPORT_STATUSES, COMMENCEMENT_STATUSES, MATERIAL_STATUSES } from '../config/constants.js';
+import {
+  REPORT_STATUSES, COMMENCEMENT_STATUSES, MATERIAL_STATUSES, YES_NO, BVAS_PERFORMANCE, TRANSMISSION_STATUSES, VOTING_SMOOTHNESS,
+} from '../config/constants.js';
 
+/**
+ * Report content follows the Polling Units Monitor's Report Sheet.
+ * `arrivalTime` is the time of arrival of INEC officials.
+ * The commencement / materials fields are retained for earlier report formats.
+ */
 const contentFields = {
   arrivalTime: Date,
+  inecOfficialsCount: { type: Number, min: 0, max: 100 },
+  apcAgentPresent: { type: String, enum: YES_NO },
+  bvasPerformance: { type: String, enum: BVAS_PERFORMANCE },
+  accreditationChallenges: { type: String, maxlength: 2000 },
+  transmission: { type: String, enum: TRANSMISSION_STATUSES },
+  votingSmoothness: { type: String, enum: VOTING_SMOOTHNESS },
+  votersPresent: { type: Number, min: 0, max: 100000 },
   accreditationStatus: { type: String, enum: COMMENCEMENT_STATUSES },
   votingStatus: { type: String, enum: COMMENCEMENT_STATUSES },
   materialsStatus: { type: String, enum: MATERIAL_STATUSES },

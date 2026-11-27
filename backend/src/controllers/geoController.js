@@ -213,7 +213,7 @@ export async function getPollingUnit(req, res) {
         FieldReport.find({ pollingUnit: pu._id, electionEvent: event._id, isFinal: true })
           .populate('observer', 'fullName agentRef')
           .sort({ submittedAt: -1 })
-          .select('reference status submittedAt observer accreditationStatus votingStatus materialsStatus')
+          .select('reference status submittedAt observer bvasPerformance transmission votersPresent')
           .lean(),
         Incident.find({ pollingUnit: pu._id, electionEvent: event._id }).sort({ createdAt: -1 }).select('reference title status priority category createdAt confirmation').lean(),
         Agent.find({ pollingUnit: pu._id }).select('fullName agentRef status type').lean(),

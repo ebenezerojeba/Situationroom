@@ -7,6 +7,7 @@ import { useLgaOptions, useWardOptions } from '../hooks/useGeoOptions';
 import { api } from '../services/api';
 import { Card, PageHeader, ErrorState, Table, Pagination, Modal, Button, Field, Input, Select, Mono, SearchInput, DemoTag, Checkbox, cx } from '../components/ui';
 import PollingUnitDetail, { PuStatusBadge } from '../components/PollingUnitDetail';
+import PrintSheetsButton from '../components/PrintSheetsButton';
 import { PU_STATUS, fmtDateTime, fmtNum } from '../utils/format';
 
 export default function PollingUnitDirectory() {
@@ -41,6 +42,11 @@ export default function PollingUnitDirectory() {
             <Button variant="secondary" icon={Download} loading={pending} onClick={() => run(() => api.download('/polling-units/export.csv', params, 'polling-units.csv'))}>
               Export CSV
             </Button>
+            {f.ward || f.lga ? (
+              <PrintSheetsButton ward={f.ward || undefined} lga={f.ward ? undefined : f.lga} label={f.ward ? 'Print ward report sheets' : 'Print LGA report sheets'} />
+            ) : (
+              <PrintSheetsButton blank label="Print blank report sheet" />
+            )}
             {can('geo:manage') && <Button icon={Plus} onClick={() => setEditing({})}>Add polling unit</Button>}
           </>
         }

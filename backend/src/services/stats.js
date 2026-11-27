@@ -312,3 +312,41 @@ export async function singlePuStatus(event, puId) {
   const map = await pollingUnitStatuses({ event, puIds: [puId] });
   return map[String(puId)];
 }
+
+/** Summaries of the Polling Units Monitor's Report Sheet answers (final reports only). */
+export async function monitorSheetStats({ event, scope = {}, from, to }) {
+  const s = normScope(scope);
+  const match = { electionEvent: event._id, isFinal: true, ...s, ...dateRange('submittedAt', { from, to }) };
+  const countBy = (field) =>
+    FieldReport.aggregate([{ $match: { ...match, [field]: { $ne: null } } }, { $group: { _id: `$${field}`, n: { $sum: 1 } } }]);
+  const [bvas, transmission, smoothness, apcAgent, totals] = await Promise.all([
+    countBy('bvasPerformance'),
+    countBy('transmission'),
+    countBy('votingSmoothness'),
+    countBy('apcAgentPresent'),
+    FieldReport.aggregate([
+      { $match: match },
+      {
+        $group: {
+          _id: null,
+          votersPresent: { $sum: { $ifNull: ['$votersPresent', 0] } },
+          inecOfficials: { $sum: { $ifNull: ['$inecOfficialsCount', 0] } },
+          withChallenges: { $sum: { $cond: [{ $gt: [{ $strLenCP: { $ifNull: ['$accreditationChallenges', ''] } }, 0] }, 1, 0] } },
+          sheetReports: { $sum: { $cond: [{ $ne: [{ $ifNull: ['$bvasPerformance', null] }, null] }, 1, 0] } },
+        },
+      },
+    ]),
+  ]);
+  const obj = (rows) => Object.fromEntries(rows.map((r) => [r._id, r.n]));
+  const t = totals[0] || {};
+  return {
+    sheetReports: t.sheetReports || 0,
+    bvasPerformance: obj(bvas),
+    transmission: obj(transmission),
+    votingSmoothness: obj(smoothness),
+    apcAgentPresent: obj(apcAgent),
+    votersPresent: t.votersPresent || 0,
+    inecOfficials: t.inecOfficials || 0,
+    reportsWithChallenges: t.withChallenges || 0,
+  };
+}
