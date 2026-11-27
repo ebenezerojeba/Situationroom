@@ -1,0 +1,14 @@
+{
+  "name": "apc-lagos-situation-room",
+  "private": true,
+  "description": "APC Lagos Election Operations and Situation Room",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "seed:reset": "npm --prefix backend run seed:reset",
+    "test:e2e": "npm --prefix backend run test:e2e"
+  }
+}

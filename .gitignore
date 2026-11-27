@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment files — never commit secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+.api.log
+.web.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Restricted data files — never commit membership registers or raw datasets
+data/private/
+*.membership.csv
+*.membership.xlsx

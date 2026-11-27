@@ -1,0 +1,104 @@
+@import 'tailwindcss';
+@import 'leaflet/dist/leaflet.css';
+
+@theme {
+  --font-sans: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* APC Lagos institutional palette */
+  --color-brand-50: #eef7f1;
+  --color-brand-100: #d5ecdd;
+  --color-brand-200: #a9d8bb;
+  --color-brand-300: #74bd92;
+  --color-brand-400: #3f9d68;
+  --color-brand-500: #138a4c;
+  --color-brand-600: #0b6b3a;
+  --color-brand-700: #08562f;
+  --color-brand-800: #064227;
+  --color-brand-900: #04301c;
+  --color-brand-950: #021d11;
+
+  --color-gold-50: #fff8e1;
+  --color-gold-100: #feedb3;
+  --color-gold-300: #f5cf55;
+  --color-gold-400: #e9b824;
+  --color-gold-500: #d4a017;
+  --color-gold-600: #a97c0c;
+  --color-gold-700: #7a5b00;
+
+  --color-ink: #1f2933;
+  --color-ink-soft: #3e4c59;
+  --color-muted: #66737f;
+  --color-line: #e3e8e5;
+  --color-canvas: #f5f7f6;
+
+  /* Operational status colours */
+  --color-st-verified: #0b6b3a;
+  --color-st-awaiting: #d4a017;
+  --color-st-none: #8a96a0;
+  --color-st-incident: #c2410c;
+  --color-st-danger: #b42318;
+
+  --shadow-card: 0 1px 2px rgba(16, 40, 28, 0.04), 0 2px 8px rgba(16, 40, 28, 0.05);
+  --shadow-pop: 0 12px 32px rgba(16, 40, 28, 0.16);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: 'tnum' 1;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle command-centre texture on the sidebar */
+.sidebar-texture {
+  background-color: var(--color-brand-900);
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(212, 160, 23, 0.1), transparent 40%),
+    linear-gradient(180deg, var(--color-brand-900), var(--color-brand-950));
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 110, 0.35);
+  border-radius: 3px;
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  border-radius: 0.5rem;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+@keyframes flash-in {
+  from { background-color: var(--color-gold-50); }
+  to { background-color: transparent; }
+}
+.flash-in {
+  animation: flash-in 2.4s ease-out;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+  .print-page { box-shadow: none !important; border: none !important; }
+}
