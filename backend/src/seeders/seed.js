@@ -4,6 +4,7 @@ import {
 } from '../models/index.js';
 import { LAGOS_LGAS } from './lagosLgas.js';
 import { DEMO_ACCOUNTS, DEMO_PASSWORD } from './demoAccounts.js';
+import { ensureInecGeography, INEC_SOURCE } from './inecGeography.js';
 import bcrypt from 'bcryptjs';
 import env from '../config/env.js';
 
@@ -59,7 +60,10 @@ export async function ensureLgas() {
   for (const l of LAGOS_LGAS) {
     await LGA.updateOne(
       { name: l.name },
-      { $setOnInsert: { name: l.name, code: l.code, state: 'Lagos', referencePoint: { ...l.referencePoint, source: 'approximate' }, dataSource: 'statutory' } },
+      {
+        $setOnInsert: { name: l.name, code: l.code, state: 'Lagos', referencePoint: { ...l.referencePoint, source: 'approximate' }, dataSource: 'statutory' },
+        $set: { inecCode: l.inecCode },
+      },
       { upsert: true }
     );
   }
@@ -67,8 +71,8 @@ export async function ensureLgas() {
 }
 
 /**
- * Removes demonstration data only. Statutory LGAs and any imported (non-demo)
- * wards, polling units, agents and users are preserved.
+ * Removes demonstration data only. Statutory LGAs, the INEC wards and polling units, and any
+ * imported (non-demo) records are preserved.
  */
 export async function clearDemoData() {
   const demoUsers = await User.find({ isDemo: true }).select('_id').lean();
@@ -122,38 +126,12 @@ export async function seedDemoData({ log = console.log } = {}) {
   });
   await Setting.findOneAndUpdate({ key: 'activeElectionEvent' }, { value: String(activeEvent._id) }, { upsert: true });
 
-  /* -------- Demo wards & polling units -------- */
-  const wardDocs = [];
-  const wardsPerLga = { Alimosho: 6, Ikorodu: 5, Kosofe: 5, 'Eti-Osa': 5, Ikeja: 5, Surulere: 5 };
-  for (const lga of lgas) {
-    const n = wardsPerLga[lga.name] || 3 + Math.floor(rand() * 2);
-    for (let w = 1; w <= n; w++) {
-      wardDocs.push({ name: `${lga.name} Demo Ward ${pad(w, 2)}`, code: `DEMO-${lga.code}-W${pad(w, 2)}`, lga: lga._id, isDemo: true, dataSource: 'demonstration' });
-    }
-  }
-  const wards = await Ward.insertMany(wardDocs);
+  /* -------- Verified INEC wards & polling units (real geography, not demo records) -------- */
+  await ensureInecGeography({ log });
+  const wards = await Ward.find({ dataSource: INEC_SOURCE }).sort({ code: 1 }).lean();
+  const pus = await PollingUnit.find({ dataSource: INEC_SOURCE }).sort({ code: 1 }).lean();
+  if (!wards.length || !pus.length) throw new Error('INEC geography dataset is missing; run the converter first');
   const lgaById = Object.fromEntries(lgas.map((l) => [String(l._id), l]));
-
-  const puDocs = [];
-  for (const ward of wards) {
-    const lga = lgaById[String(ward.lga)];
-    const wardNo = ward.code.split('-W')[1];
-    const n = 4 + Math.floor(rand() * 4);
-    for (let p = 1; p <= n; p++) {
-      puDocs.push({
-        name: `Demo Polling Unit ${pad(p, 2)}, ${lga.name} Ward ${wardNo}`,
-        code: `DEMO-${lga.code}-W${wardNo}-PU${pad(p, 3)}`,
-        ward: ward._id,
-        lga: ward.lga,
-        address: 'Demonstration record — no physical address',
-        location: { verified: false },
-        isDemo: true,
-        dataSource: 'demonstration',
-      });
-    }
-  }
-  const pus = await PollingUnit.insertMany(puDocs);
-  log(`[seed] ${wards.length} demonstration wards, ${pus.length} demonstration polling units`);
 
   /* -------- Field agents -------- */
   const agentDocs = [];
@@ -207,10 +185,10 @@ export async function seedDemoData({ log = console.log } = {}) {
       const lga = lgaByCode[acc.lgaCode];
       doc.assignedLga = lga._id;
       if (acc.wardIndex) {
-        const ward = wards.find((w) => w.code === `DEMO-${acc.lgaCode}-W${pad(acc.wardIndex, 2)}`);
+        const ward = wards.filter((w) => String(w.lga) === String(lga._id))[acc.wardIndex - 1];
         doc.assignedWard = ward._id;
         if (acc.puIndex) {
-          const pu = pus.find((p) => p.code === `DEMO-${acc.lgaCode}-W${pad(acc.wardIndex, 2)}-PU${pad(acc.puIndex, 3)}`);
+          const pu = pus.filter((p) => String(p.ward) === String(ward._id))[acc.puIndex - 1];
           // The demo observer gets a dedicated agent record so the live demonstration starts with no report.
           demoObserverAgent = await Agent.findOneAndUpdate(
             { pollingUnit: pu._id, type: 'observer' },

@@ -119,8 +119,11 @@ async function main() {
   check('polling units filtered by LGA', puAll.data.items.length > 0 && puAll.data.items.every((p) => p.lga._id === ikeja._id));
   const puNone = await get(sa.token, `/polling-units?lga=${ikeja._id}&status=no_report&limit=200`);
   check('status filter returns only units with no report', puNone.data.items.every((p) => p.reporting.status === 'no_report'), puNone.data.items.map((p) => p.reporting.status));
-  const puSearch = await get(sa.token, `/polling-units?q=${encodeURIComponent('DEMO-IKJ-W01-PU001')}`);
-  check('search by polling-unit code', puSearch.data.items.length === 1 && puSearch.data.items[0].code === 'DEMO-IKJ-W01-PU001');
+  const sampleCode = puAll.data.items[0].code;
+  const puSearch = await get(sa.token, `/polling-units?q=${encodeURIComponent(sampleCode)}`);
+  check('search by INEC polling-unit code', puSearch.data.items.some((p) => p.code === sampleCode) && /^24-11-\d{2}-\d{3}$/.test(sampleCode), sampleCode);
+  const lagosTotals = (await get(sa.token, '/dashboard/overview')).data.stats;
+  check('INEC geography loaded (245 wards, 488 polling units)', lagosTotals.wards === 245 && lagosTotals.pollingUnits === 488, [lagosTotals.wards, lagosTotals.pollingUnits]);
 
   // 5. Field observer logs in
   console.log('5. Field observer login');

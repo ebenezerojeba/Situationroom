@@ -1,0 +1,4173 @@
+{
+ "source": "INEC Lagos — Mock Accreditation & Result Upload Exercise using BVAS (polling-unit list)",
+ "sourceFile": "MOCK WITH BVAS_112158.xlsx",
+ "exercise": {
+  "name": "INEC Mock Accreditation & Result Upload Exercise (BVAS)",
+  "date": "2026-11-28",
+  "window": "08:30–14:30 WAT"
+ },
+ "generatedAt": "2026-11-27T21:24:26.608Z",
+ "counts": {
+  "lgas": 20,
+  "wards": 245,
+  "pollingUnits": 488,
+  "excludedRows": 2
+ },
+ "wards": [
+  {
+   "code": "24-01-01",
+   "name": "ISALE/IDIMANGORO",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-02",
+   "name": "ILORO/ONIPETESI",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-03",
+   "name": "ONIWAYA/PAPA-UKU",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-04",
+   "name": "AGBOTIKUYO/DOPEMU",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-05",
+   "name": "OYEWOLE / PAPA ASHAFA",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-06",
+   "name": "OKEKOTO",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-07",
+   "name": "KEKE",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-08",
+   "name": "DAROCHA",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-09",
+   "name": "TABON TABON / OKO OBA",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-10",
+   "name": "ORILE AGEGE / OKO OBA",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-11",
+   "name": "ISALE ODO",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-02-01",
+   "name": "AGO HAUSA",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-02",
+   "name": "AWODI ORA",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-03",
+   "name": "WILMER",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-04",
+   "name": "OLODI",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-05",
+   "name": "TOLU",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-06",
+   "name": "TEMIDIRE I",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-07",
+   "name": "OJO ROAD",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-08",
+   "name": "LAYENI",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-09",
+   "name": "ALABA ORO",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-10",
+   "name": "MOSAFEJO",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-11",
+   "name": "TEMIDIRE II",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-03-01",
+   "name": "SHASHA/AKOWONJO",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-02",
+   "name": "EGBEDA/ ALIMOSHO",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-03",
+   "name": "IDIMU/ISHERI OLOFIN",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-04",
+   "name": "IKOTUN/IJEGUN",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-05",
+   "name": "EGBE/AGODO",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-06",
+   "name": "IGANDO/EGAN",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-07",
+   "name": "IPAJA NORTH",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-08",
+   "name": "IPAJA SOUTH",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-09",
+   "name": "AYOBO/IJON VILLAGE (CAMP DAVID)",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-10",
+   "name": "PLEASURE/OKE-ODO",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-11",
+   "name": "ABULE- EGBA/ABORU/MEIRAN/ALA G",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-04-01",
+   "name": "AMUWO-ODOFIN HOUSING ESTAATE MILE 2",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-02",
+   "name": "FESTACI",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-03",
+   "name": "FESTAC II",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-04",
+   "name": "KIRIKIRI",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-05",
+   "name": "AMUWO",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-06",
+   "name": "IJEGUN",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-07",
+   "name": "SATELLITE",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-08",
+   "name": "IREDE",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-09",
+   "name": "IBESHE",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-10",
+   "name": "IGBOLOGUN",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-11",
+   "name": "FESTAC III",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-05-01",
+   "name": "Marine Rd & Environs",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-02",
+   "name": "Liverpool Rd & Environs",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-03",
+   "name": "Creek/Tin-can/Snake Island",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-04",
+   "name": "Pelewura",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-05",
+   "name": "ljora",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-06",
+   "name": "Olojowon/Alli-Dogo",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-07",
+   "name": "Gaskiya",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-08",
+   "name": "Afolabi Alasia",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-09",
+   "name": "Malu Road",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-10",
+   "name": "Sari",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-06-01",
+   "name": "POSUKOH",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-02",
+   "name": "AWHANJIGOH",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-03",
+   "name": "IBEREKO",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-04",
+   "name": "APA",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-05",
+   "name": "KETA EAST",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-06",
+   "name": "IWORO/GBANKO",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-07",
+   "name": "AJIDO",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-08",
+   "name": "ILOGBO/ARAROMI",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-09",
+   "name": "IKOGA",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-10",
+   "name": "AJARA",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-11",
+   "name": "IYAAFIN",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-07-01",
+   "name": "ETITA EBODE",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-02",
+   "name": "LAGBADE",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-03",
+   "name": "POPOOPA",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-04",
+   "name": "OKE BALOGUN",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-05",
+   "name": "AJAGANABE",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-06",
+   "name": "ISE IGBOGUN",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-07",
+   "name": "ORIBA LADABA",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-08",
+   "name": "ABOMITI",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-09",
+   "name": "AGBOWA",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-10",
+   "name": "AGBOWA IKOSI",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-11",
+   "name": "AGO OWU",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-12",
+   "name": "ORUGBO",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-13",
+   "name": "ILARA",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-14",
+   "name": "IBONWON",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-15",
+   "name": "ODORAGUNSIN",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-16",
+   "name": "POKA",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-17",
+   "name": "ODOMOLA",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-18",
+   "name": "EJINRIN",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-19",
+   "name": "ITOIKIN",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-08-01",
+   "name": "VICTORIA ISLAND I",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-02",
+   "name": "VICTORIA ISLAND II",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-03",
+   "name": "ILASAN HOUSING ESTATE",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-04",
+   "name": "LEKKI/IKATE AND ENVIRONS",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-05",
+   "name": "ILADO/ETI OSA AND ENVIRONSIGBO-EFON",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-06",
+   "name": "AJAH/SANGOTEDO",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-07",
+   "name": "ADO/LANGBASA/BADORE",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-08",
+   "name": "IKOYII",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-09",
+   "name": "IKOYI II",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-10",
+   "name": "OBALENDE",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-09-01",
+   "name": "IBEJU I",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-02",
+   "name": "IBEJU II",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-03",
+   "name": "ORIMEDU I",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-04",
+   "name": "ORIMEDU II",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-05",
+   "name": "ORIMEDU III",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-06",
+   "name": "IWEREKUNI",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-07",
+   "name": "IWEREKUN II",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-08",
+   "name": "LEKKII",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-09",
+   "name": "LEKKI II",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-10",
+   "name": "SIRIWON/IGBEKODO I",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-11",
+   "name": "SIRIWON/IGBEKODO II",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-10-01",
+   "name": "IJAYE",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-02",
+   "name": "OLD IFAKO/KARAOLE",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-03",
+   "name": "NEW IFAKO/OYEMEKUN",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-04",
+   "name": "FAGBA/AKUTE ROAD",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-05",
+   "name": "IJU ISAGA",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-06",
+   "name": "IJU-OBAWOLE",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-07",
+   "name": "PAMADA/ABULE-EGBA",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-08",
+   "name": "IJAIYE/OJOKORO",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-09",
+   "name": "IJAIYE/AGBADO/KOLLINGTO N",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-10",
+   "name": "IJAIYE/AGBADO/KOLLINGTO N",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-11",
+   "name": "ALAKUKO/KOLLINGTON",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-11-01",
+   "name": "ANIFOWOSHE/IKEJA",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-02",
+   "name": "OJODU/AGIDINGBI/OMOLE",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-03",
+   "name": "ALAUSA/OREGUN/OLUSOSU N",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-04",
+   "name": "AIRPORT/ONIPETESI/ ONILEKERE",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-05",
+   "name": "IPODO/SERIKI ARO",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-06",
+   "name": "ADEKUNLE VILL./ADENIYI JONES/OGBA",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-07",
+   "name": "OKE-IRA/AGUDA",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-08",
+   "name": "ONIGBONGBO/MILITARY CANTONMENT",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-09",
+   "name": "GRA/POLICE BARRACKS",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-10",
+   "name": "WASIMI/OPEBI/ALLEN",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-12-01",
+   "name": "ISELE I",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-02",
+   "name": "ISELE II",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-03",
+   "name": "ISELE III",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-04",
+   "name": "AGA/IJOMU",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-05",
+   "name": "IPAKODO",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-06",
+   "name": "IMOTAI",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-07",
+   "name": "IMOTA II",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-08",
+   "name": "ISIU",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-09",
+   "name": "IGBOGBO I",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-10",
+   "name": "IGBOGBO II",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-11",
+   "name": "BAIYEKU/ORETA",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-12",
+   "name": "IBESHE",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-13",
+   "name": "IJEDEI",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-14",
+   "name": "IJEDE II",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-15",
+   "name": "AGURA/IPONMI",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-16",
+   "name": "ODOGUNYAN",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-17",
+   "name": "ERIKORODO",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-18",
+   "name": "AGBALA",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-19",
+   "name": "OLORUNDA/IGBAGA",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-13-01",
+   "name": "OWORONSHOKI",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-02",
+   "name": "IFAKO/SOLUYI",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-03",
+   "name": "ANTHONY/MENDE",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-04",
+   "name": "OJOTA/OGUDU",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-05",
+   "name": "KETU/ALAPERE",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-06",
+   "name": "IKOSI/KETU",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-07",
+   "name": "ISHERI/OLOWORA",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-08",
+   "name": "AGBOYII",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-09",
+   "name": "AGBOYI II",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-10",
+   "name": "OWODE AJEGUNLE",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-14-01",
+   "name": "OLOWOGBOWO/ELEGBATA",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-02",
+   "name": "OLUWOLE",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-03",
+   "name": "IDUMOTA/OKE",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-04",
+   "name": "OJU-OTO",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-05",
+   "name": "OKO-AWO",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-06",
+   "name": "OBADINA/AGARAWU",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-07",
+   "name": "IDUNTAFA",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-08",
+   "name": "ILUPESI",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-09",
+   "name": "ISALE AGBEDE",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-10",
+   "name": "OLOSUN",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-11",
+   "name": "OLUSHI/KAKAWA",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-12",
+   "name": "POPO-AGUDA",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-13",
+   "name": "ANIKANTAMO",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-14",
+   "name": "OKO-FAJI",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-15",
+   "name": "EIYEKOLE",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-16",
+   "name": "ONIKAN",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-17",
+   "name": "SANDGROUSE",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-18",
+   "name": "EPETEDO",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-19",
+   "name": "LAFIAJI/EBUTE",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-15-01",
+   "name": "OTTO/IDDO",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-02",
+   "name": "EPETEDO",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-03",
+   "name": "OLALEYE VILLAGE",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-04",
+   "name": "MAKOKO/EBUTE METTA",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-05",
+   "name": "OYINGBO MARKET/EBUTE METTA",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-06",
+   "name": "GLOVER/EBUTE METTA",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-07",
+   "name": "OKO-BABA",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-08",
+   "name": "OYEDIRAN ESTATE/ABULE OJA",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-09",
+   "name": "ALAGOMEJI",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-10",
+   "name": "IWAYA",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-11",
+   "name": "YABA/IGBOBI",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-16-01",
+   "name": "ALAKARA",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-02",
+   "name": "IDI ORO/ODI OLOWO",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-03",
+   "name": "BABALOSA",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-04",
+   "name": "OJUWOYE",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-05",
+   "name": "ILUPEJU",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-06",
+   "name": "OLATEJU",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-07",
+   "name": "KAYODE/FADEYI",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-08",
+   "name": "MUSHIN ATEWOLARA",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-09",
+   "name": "PAPA AJAO",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-10",
+   "name": "ILASAMAJA",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-11",
+   "name": "BABALOSA/IDI ARABA",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-12",
+   "name": "IDI ARABA",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-13",
+   "name": "ITIRE",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-14",
+   "name": "ILUPEJU INDUSTRIAL",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-17-01",
+   "name": "OJO-TOWN",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-02",
+   "name": "OKOKOMAIKO",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-03",
+   "name": "AJANGBADI",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-04",
+   "name": "IJANIKIN",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-05",
+   "name": "IBA",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-06",
+   "name": "ILOGBO",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-07",
+   "name": "IREWE",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-08",
+   "name": "TAFFI",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-09",
+   "name": "ETEGBIN",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-10",
+   "name": "IDOLUWO",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-11",
+   "name": "SABO-ONIBA",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-18-01",
+   "name": "OSHODI/BOLADE",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-02",
+   "name": "ORILE-OSHODI",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-03",
+   "name": "ISOLO",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-04",
+   "name": "AJAO ESTATE",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-05",
+   "name": "ILASAMAJA",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-06",
+   "name": "MAFOLUKU",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-07",
+   "name": "SOGUNLE",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-08",
+   "name": "SOGUNLE/ALASIA",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-09",
+   "name": "OKOTA",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-10",
+   "name": "ISHAGATEDO",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-11",
+   "name": "OKE-AFA/EJIGBO",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-19-01",
+   "name": "ONIPANU",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-02",
+   "name": "PALMGROVE",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-03",
+   "name": "ALADE",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-04",
+   "name": "BAJULAIYE",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-05",
+   "name": "MAFOWOKU/PEDRO",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-06",
+   "name": "LAD LAK/BARIGA",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-07",
+   "name": "ILAJE AKOKA",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-08",
+   "name": "IGBOBI/FADEYI",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-09",
+   "name": "FOLA AGORO/IGBARI AKOKA",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-10",
+   "name": "GBAGADA PHASE 1",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-11",
+   "name": "GBAGADA PHASE 2",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-12",
+   "name": "ABULE OKUTA/ILAJE BARIGA",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-20-01",
+   "name": "ORILE",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-02",
+   "name": "AGUDA",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-03",
+   "name": "IJESHATEDO",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-04",
+   "name": "AKINHANMI COLE",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-05",
+   "name": "YABA OJUELEGBA",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-06",
+   "name": "IGBAJA STADIUM",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-07",
+   "name": "SHITTA OGUNLANA",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-08",
+   "name": "ADENIRAN OGUNSANYA",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-09",
+   "name": "IPONRI HOUSING/ERIC MOOREJUNCTION",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-10",
+   "name": "COKER",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-11",
+   "name": "ITIRE",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-12",
+   "name": "IKATE",
+   "lga": "Surulere"
+  }
+ ],
+ "pollingUnits": [
+  {
+   "code": "24-01-01-001",
+   "name": "ST.JOSEPH COMM.HIGH SCHOOL ILORO",
+   "wardCode": "24-01-01",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-01-007",
+   "name": "KAMORU ALIMI/SEBIOTIMO STREET 1",
+   "wardCode": "24-01-01",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-01-031",
+   "name": "ANWAR-UL-ISLAM COLLEGE",
+   "wardCode": "24-01-01",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-02-006",
+   "name": "WITHIN OLABI SQUARE",
+   "wardCode": "24-01-02",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-03-017",
+   "name": "OLUSANYA PRIMARY SCHOOL 1",
+   "wardCode": "24-01-03",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-03-056",
+   "name": "SALVATION ARMY PRY.SCHOOL",
+   "wardCode": "24-01-03",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-04-008",
+   "name": "BOLA-AYENI/MULERO JUNCTION",
+   "wardCode": "24-01-04",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-04-043",
+   "name": "IBUKUN-OLU PRY.SCHOOL",
+   "wardCode": "24-01-04",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-05-001",
+   "name": "STATE HIGH SCHOOL OYEWOLE",
+   "wardCode": "24-01-05",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-05-037",
+   "name": "24,MOMODU STREET",
+   "wardCode": "24-01-05",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-06-012",
+   "name": "ST.PETERS BLESSED PRY.SCHOOL OKEKOTO",
+   "wardCode": "24-01-06",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-06-037",
+   "name": "10, ASHIPA STREET",
+   "wardCode": "24-01-06",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-07-004",
+   "name": "24, OGUNJI STREET",
+   "wardCode": "24-01-07",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-07-006",
+   "name": "DAIRY FARM SECONDARY SCHOOL",
+   "wardCode": "24-01-07",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-08-021",
+   "name": "1, MAJARO STREET",
+   "wardCode": "24-01-08",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-08-043",
+   "name": "57, SHIABA STREET",
+   "wardCode": "24-01-08",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-09-012",
+   "name": "METHODIST PRY.SCH. TABON TABON. OKO OBA",
+   "wardCode": "24-01-09",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-09-045",
+   "name": "1, ALAFIA STREET",
+   "wardCode": "24-01-09",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-10-032",
+   "name": "ORILE AGEGE COMMUNITY SECONDARY SCHOOL",
+   "wardCode": "24-01-10",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-10-041",
+   "name": "21,OLAROKUN STREET",
+   "wardCode": "24-01-10",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-11-001",
+   "name": "13, AYIGE STREET",
+   "wardCode": "24-01-11",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-01-11-024",
+   "name": "GOVERNMENT COLLEGE ALAAGBA 1",
+   "wardCode": "24-01-11",
+   "lga": "Agege"
+  },
+  {
+   "code": "24-02-01-014",
+   "name": "58, BABANI STREET",
+   "wardCode": "24-02-01",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-01-024",
+   "name": "SIDI/TESI JUNCTION",
+   "wardCode": "24-02-01",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-02-037",
+   "name": "UNITED PRY SCHOOL",
+   "wardCode": "24-02-02",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-02-054",
+   "name": "1, KALEJAIYE ADEBOYE CLOSE",
+   "wardCode": "24-02-02",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-03-001",
+   "name": "IN FRONT OF IDEWU STREET",
+   "wardCode": "24-02-03",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-03-053",
+   "name": "2, PALACE ROAD",
+   "wardCode": "24-02-03",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-04-007",
+   "name": "40/44, SALAMI STREET",
+   "wardCode": "24-02-04",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-04-012",
+   "name": "ARAROMI PRIMARY SCH. (BALE STREET)",
+   "wardCode": "24-02-04",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-05-001",
+   "name": "LA PRIMARY SCHOOL UGBEWANKWO",
+   "wardCode": "24-02-05",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-05-069",
+   "name": "27 TAIWO STREET",
+   "wardCode": "24-02-05",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-06-003",
+   "name": "56,TEMIDIRE STREET",
+   "wardCode": "24-02-06",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-06-006",
+   "name": "48,ADEOLU STREET",
+   "wardCode": "24-02-06",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-07-017",
+   "name": "79, OJO ROAD STREET",
+   "wardCode": "24-02-07",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-07-029",
+   "name": "SURU PRY SCHOOL,OYEDEJI",
+   "wardCode": "24-02-07",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-08-024",
+   "name": "4, ANJORIN STREET",
+   "wardCode": "24-02-08",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-08-060",
+   "name": "18, OLUBUADE STREET",
+   "wardCode": "24-02-08",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-09-014",
+   "name": "OLANIYONU PRY SCHOOL",
+   "wardCode": "24-02-09",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-09-017",
+   "name": "60, MOSAFEJO ROAD",
+   "wardCode": "24-02-09",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-10-011",
+   "name": "8, IMAM STREET,AMUKOKO",
+   "wardCode": "24-02-10",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-10-046",
+   "name": "OPEN SPACE AT ADEDAYO STREET",
+   "wardCode": "24-02-10",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-11-004",
+   "name": "43, AKPIRI STREET",
+   "wardCode": "24-02-11",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-02-11-016",
+   "name": "14 AGBE STREET",
+   "wardCode": "24-02-11",
+   "lga": "Ajeromi-Ifelodun"
+  },
+  {
+   "code": "24-03-01-007",
+   "name": "COMMUNITY GRAMMAR SCHOOLI",
+   "wardCode": "24-03-01",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-01-048",
+   "name": "FRONT OF 1, EJIGBO ROAD,",
+   "wardCode": "24-03-01",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-02-047",
+   "name": "ISHOLA BANIRE/ALABATA III",
+   "wardCode": "24-03-02",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-02-059",
+   "name": "EGBEDA/IDIMU ROAD",
+   "wardCode": "24-03-02",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-03-041",
+   "name": "WITHIN OGBOMOSHO VILLAGE II",
+   "wardCode": "24-03-03",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-03-085",
+   "name": "ADIMULA JUNCTION AT LIASU ROAD COUNCIL IDIMU",
+   "wardCode": "24-03-03",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-04-110",
+   "name": "IFELODUN/MARIA IBIRONKE JUNCTION I",
+   "wardCode": "24-03-04",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-04-240",
+   "name": "MACILAND JUNCTION / ADEGBUYI IJEGUN",
+   "wardCode": "24-03-04",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-05-015",
+   "name": "OLADIMEJI T.T COMPOUNDS",
+   "wardCode": "24-03-05",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-05-048",
+   "name": "37,ABANISE STREET EGBE II",
+   "wardCode": "24-03-05",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-06-005",
+   "name": "INSIDE TOWN HALL,EGAN",
+   "wardCode": "24-03-06",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-06-032",
+   "name": "5, OSUNBA COMPOUND, AKESAN",
+   "wardCode": "24-03-06",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-07-003",
+   "name": "IN FRONT OF BLK.129, ABESAN I",
+   "wardCode": "24-03-07",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-07-018",
+   "name": "BLOCK 463,ABESAN ESTATE I",
+   "wardCode": "24-03-07",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-08-002",
+   "name": "3RD AVENUE 31 RD. D CLOSE I",
+   "wardCode": "24-03-08",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-08-044",
+   "name": "ABEOKUTA/SOSANYA III",
+   "wardCode": "24-03-08",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-09-008",
+   "name": "OPEN SPACE AT ITA BAALE ISHEFUN",
+   "wardCode": "24-03-09",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-09-014",
+   "name": "OPEN SPACE KOLOBA/ALAJA TOWN",
+   "wardCode": "24-03-09",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-10-050",
+   "name": "DADA AKANO/OYEWO",
+   "wardCode": "24-03-10",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-10-076",
+   "name": "AMOKE ALASELA",
+   "wardCode": "24-03-10",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-11-076",
+   "name": "AMIKANLE MARKET",
+   "wardCode": "24-03-11",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-03-11-109",
+   "name": "ADEWUNMI MOSAFEJO JUNCTION/ALARO OLOTA",
+   "wardCode": "24-03-11",
+   "lga": "Alimosho"
+  },
+  {
+   "code": "24-04-01-062",
+   "name": "BETWEEN BLOCK 10 & BLOCK 12",
+   "wardCode": "24-04-01",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-01-080",
+   "name": "INFRONT OF CAPITAL OIL",
+   "wardCode": "24-04-01",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-02-029",
+   "name": "24 RD.OPP.ANSARUDDEEN ISLAMIC CENTRE",
+   "wardCode": "24-04-02",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-02-058",
+   "name": "BAALE STREET AGBEJI JUNCTION, SOBA",
+   "wardCode": "24-04-02",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-03-026",
+   "name": "3RD AVENUE 'T' CLOSE",
+   "wardCode": "24-04-03",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-03-061",
+   "name": "5TH AVENUE IN FRONT OF BLOCK 3",
+   "wardCode": "24-04-03",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-04-018",
+   "name": "9/11 IJA OGBOMO ST.MAGBESA",
+   "wardCode": "24-04-04",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-04-040",
+   "name": "7,AKERE STREET",
+   "wardCode": "24-04-04",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-05-020",
+   "name": "OPP.8 IDOWU STREET",
+   "wardCode": "24-04-05",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-05-041",
+   "name": "JUNCTION OF OTUN-OBA OLAYEMI STREET",
+   "wardCode": "24-04-05",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-06-001",
+   "name": "BAALE MARKET SQUARE (INFRONT OF BALE'S PALACE ROAD IJEGUN EGBA)",
+   "wardCode": "24-04-06",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-06-037",
+   "name": "31,AKINTOMIDE STREET IJEGUN",
+   "wardCode": "24-04-06",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-07-075",
+   "name": "IN FRONT OF NATIONAL BANK ESTATE",
+   "wardCode": "24-04-07",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-08-011",
+   "name": "OPP.OF CENTRAL MOSQUE IKAARE",
+   "wardCode": "24-04-08",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-08-013",
+   "name": "IREDE TOWN HALL I",
+   "wardCode": "24-04-08",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-09-005",
+   "name": "L.A. PRIMARY SCHOOL,IBESHE I",
+   "wardCode": "24-04-09",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-09-021",
+   "name": "OPPOSITE OBA'S PALACE IBASA",
+   "wardCode": "24-04-09",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-10-009",
+   "name": "OPPOSITE IGBOLOGUN TOWN HALL II",
+   "wardCode": "24-04-10",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-10-015",
+   "name": "WITHIN AGALA AJEBO VILLAGE I",
+   "wardCode": "24-04-10",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-11-006",
+   "name": "IN FRONT OF LORAL NURS.& PRY.SCHOOL",
+   "wardCode": "24-04-11",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-04-11-019",
+   "name": "3RD AVENUE PRIMARY SCHOOL I",
+   "wardCode": "24-04-11",
+   "lga": "Amuwo-Odofin"
+  },
+  {
+   "code": "24-05-01-028",
+   "name": "Senbajo Close",
+   "wardCode": "24-05-01",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-01-029",
+   "name": "Open Space by Liverpool Market",
+   "wardCode": "24-05-01",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-02-001",
+   "name": "Azare Crescent/Liverpool Rd",
+   "wardCode": "24-05-02",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-02-002",
+   "name": "Liverpool Rd/Dan-Fodio Rd",
+   "wardCode": "24-05-02",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-03-006",
+   "name": "Queens Barracks",
+   "wardCode": "24-05-03",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-03-009",
+   "name": "Dual Rd/Ashanti Rd/Randle Rd",
+   "wardCode": "24-05-03",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-04-003",
+   "name": "Burma Rd/Plateau Rd",
+   "wardCode": "24-05-04",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-04-004",
+   "name": "Junction of Plateau/Burma Road",
+   "wardCode": "24-05-04",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-05-002",
+   "name": "ljora Oloye Primary School",
+   "wardCode": "24-05-05",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-05-018",
+   "name": "Infront of ljora Primary School",
+   "wardCode": "24-05-05",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-06-022",
+   "name": "Onakoya Street",
+   "wardCode": "24-05-06",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-06-023",
+   "name": "Onakoya Lane/Onakoya Close",
+   "wardCode": "24-05-06",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-07-003",
+   "name": "Badia Primary School",
+   "wardCode": "24-05-07",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-07-007",
+   "name": "Giwa Street",
+   "wardCode": "24-05-07",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-08-005",
+   "name": "Amusu Street I",
+   "wardCode": "24-05-08",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-08-006",
+   "name": "Amusu Street Il",
+   "wardCode": "24-05-08",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-09-007",
+   "name": "Baptist Primary School,Marine Beach",
+   "wardCode": "24-05-09",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-09-008",
+   "name": "Baptist Primary School",
+   "wardCode": "24-05-09",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-10-033",
+   "name": "Adekunle Deen/Fassy Close/Adesina Street",
+   "wardCode": "24-05-10",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-05-10-046",
+   "name": "8,Adekunle Deen Street",
+   "wardCode": "24-05-10",
+   "lga": "Apapa"
+  },
+  {
+   "code": "24-06-01-001",
+   "name": "INSIDE BADAGRY GRAMMAR SCH, BADAGRY",
+   "wardCode": "24-06-01",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-01-006",
+   "name": "OUR LADY OF APOSTLE PRY SCH,BADAGRY",
+   "wardCode": "24-06-01",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-02-010",
+   "name": "AUD PRY SCHOOL,BADAGRY",
+   "wardCode": "24-06-02",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-02-015",
+   "name": "METHODIST HIGH SCHOOL,BADAGRY",
+   "wardCode": "24-06-02",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-03-005",
+   "name": "LA PRY SCHOOL,IBEREKO",
+   "wardCode": "24-06-03",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-03-016",
+   "name": "ANGLICAN PRY SCHOOL ARADAGUN/MOSAFEJO 1",
+   "wardCode": "24-06-03",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-04-002",
+   "name": "LA PRY SCHOOL,APA",
+   "wardCode": "24-06-04",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-04-008",
+   "name": "INSIDE COMMUNITY HALL,GBAJI",
+   "wardCode": "24-06-04",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-05-005",
+   "name": "KANKON SECONDARY SCHOOL,KANKON",
+   "wardCode": "24-06-05",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-05-016",
+   "name": "SALVATION ARMY SCHOOL, BOGLO",
+   "wardCode": "24-06-05",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-06-003",
+   "name": "ANGLICAN PRY SCHOOL,IMEKE",
+   "wardCode": "24-06-06",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-06-007",
+   "name": "INISDE ANGLICAN PRY SCHOOL,IWORO",
+   "wardCode": "24-06-06",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-07-002",
+   "name": "INSIDE LA PRY SCHOOL,AJIDO",
+   "wardCode": "24-06-07",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-07-006",
+   "name": "INSIDE UNITY PRY SCH,AJIDO",
+   "wardCode": "24-06-07",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-08-003",
+   "name": "INSIDE ARAROMI/ILOGBO SEC SCH, OKO AFO",
+   "wardCode": "24-06-08",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-08-014",
+   "name": "INSIDE SALVATION ARMY PRY SCH ILOGBO",
+   "wardCode": "24-06-08",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-09-006",
+   "name": "TOWN HALL IKOGA ZABBE",
+   "wardCode": "24-06-09",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-09-025",
+   "name": "OPEN SPACE OPP.IKOGA GRAMMAR SCHOOL IKOGA",
+   "wardCode": "24-06-09",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-10-003",
+   "name": "AJARA TOPA TOWN HALL,AJARA",
+   "wardCode": "24-06-10",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-10-022",
+   "name": "AJARA GRAMMAR SCHOOL,AJARA",
+   "wardCode": "24-06-10",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-11-003",
+   "name": "LA PRY SCHOOL,IYAAFIN",
+   "wardCode": "24-06-11",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-06-11-006",
+   "name": "TOWN HALL,AGNOVIPE",
+   "wardCode": "24-06-11",
+   "lga": "Badagry"
+  },
+  {
+   "code": "24-07-01-005",
+   "name": "LUGBASA STR",
+   "wardCode": "24-07-01",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-01-006",
+   "name": "INFRONT OF NO 53 IDI ABA",
+   "wardCode": "24-07-01",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-02-012",
+   "name": "INFRONT OF NO 42 LAGOS",
+   "wardCode": "24-07-02",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-02-013",
+   "name": "AT THE JUNCTION OF AGBALA SOLOMON",
+   "wardCode": "24-07-02",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-03-002",
+   "name": "ST MICHEAL ANG SCHL II",
+   "wardCode": "24-07-03",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-03-006",
+   "name": "INFRONT OF NO 5 AREH STR",
+   "wardCode": "24-07-03",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-04-002",
+   "name": "BACK OF CENTRAL MOSQUE",
+   "wardCode": "24-07-04",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-04-003",
+   "name": "INFRONT OF LG DISP OKE OYINBO",
+   "wardCode": "24-07-04",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-05-011",
+   "name": "OPEN SPACE AT ITUNGBEHIN STR II",
+   "wardCode": "24-07-05",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-05-025",
+   "name": "INFRONT OF NO 15 KASALI OLUWO STR",
+   "wardCode": "24-07-05",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-06-001",
+   "name": "LG PRY SCHL ISEI",
+   "wardCode": "24-07-06",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-06-010",
+   "name": "INFRONT OF LG DISP OKE IGBODILE",
+   "wardCode": "24-07-06",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-07-014",
+   "name": "LG PRY SCHL LADABA",
+   "wardCode": "24-07-07",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-07-020",
+   "name": "LG PRY SCHL ITO OMUI",
+   "wardCode": "24-07-07",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-08-016",
+   "name": "IGBO APAWA VILLAGE I",
+   "wardCode": "24-07-08",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-08-034",
+   "name": "LG PRY SCHL ILEGE I",
+   "wardCode": "24-07-08",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-09-005",
+   "name": "LG PRY SCHL AGBOWA II",
+   "wardCode": "24-07-09",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-09-009",
+   "name": "OPP P & T AGBOWA",
+   "wardCode": "24-07-09",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-10-004",
+   "name": "ADO VILLAGE",
+   "wardCode": "24-07-10",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-10-008",
+   "name": "INFRONT OF NO 5 AIYEGBAMI STR I",
+   "wardCode": "24-07-10",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-11-001",
+   "name": "METH.PRY SCHL",
+   "wardCode": "24-07-11",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-11-012",
+   "name": "OTA PRY SCHL III",
+   "wardCode": "24-07-11",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-12-001",
+   "name": "ANG PRY SCHL AJEBO I",
+   "wardCode": "24-07-12",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-12-002",
+   "name": "R.C.M PRY SCHL",
+   "wardCode": "24-07-12",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-13-004",
+   "name": "ANG PRY SCHL IGBOYE I",
+   "wardCode": "24-07-13",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-13-006",
+   "name": "ODOYAN GUNSHIN II",
+   "wardCode": "24-07-13",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-14-001",
+   "name": "INFRONT OF TOWN HALL ODOSIWOLA",
+   "wardCode": "24-07-14",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-14-002",
+   "name": "AUD PRY SCHL IBONWON I",
+   "wardCode": "24-07-14",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-15-008",
+   "name": "UPE PRY SCHL ODOGBAWOJO II",
+   "wardCode": "24-07-15",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-15-011",
+   "name": "OKEMAGBA HIGH SCHL MOJODA III",
+   "wardCode": "24-07-15",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-16-002",
+   "name": "LG PRY SCHL NOFORIJA I",
+   "wardCode": "24-07-16",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-16-004",
+   "name": "POBO PRY SCHL POKA I",
+   "wardCode": "24-07-16",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-17-001",
+   "name": "R.C.M PRY SCHL ODOMOLA I",
+   "wardCode": "24-07-17",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-17-011",
+   "name": "COMM.HIGH SCHL IRAYE II",
+   "wardCode": "24-07-17",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-18-006",
+   "name": "R.C.M PRY SCHL KETU II",
+   "wardCode": "24-07-18",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-18-007",
+   "name": "MARKET OFFICE EJINRIN",
+   "wardCode": "24-07-18",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-19-010",
+   "name": "TEMU VILLAGE I",
+   "wardCode": "24-07-19",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-07-19-011",
+   "name": "R.C.M PRY SCHL III",
+   "wardCode": "24-07-19",
+   "lga": "Epe"
+  },
+  {
+   "code": "24-08-01-011",
+   "name": "BAR-BEACH TOWER II",
+   "wardCode": "24-08-01",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-01-030",
+   "name": "GOVERNMENT COLLEGE V/ISLAND I",
+   "wardCode": "24-08-01",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-02-078",
+   "name": "FRONT OF ONIRU PALACE ROAD",
+   "wardCode": "24-08-02",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-02-083",
+   "name": "VICTORIA ISLAND JUNIOR SEC. SCH.I",
+   "wardCode": "24-08-02",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-03-005",
+   "name": "BLOCK 81,ILASAN HOUSING ESTATE II",
+   "wardCode": "24-08-03",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-03-023",
+   "name": "ILASAN/MAIYEGUN",
+   "wardCode": "24-08-03",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-04-004",
+   "name": "ENTRANCE OF IKATE II",
+   "wardCode": "24-08-04",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-04-025",
+   "name": "AJIRAN PRY.SCH.I",
+   "wardCode": "24-08-04",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-05-001",
+   "name": "TOWN I",
+   "wardCode": "24-08-05",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-05-028",
+   "name": "TOWN HALL",
+   "wardCode": "24-08-05",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-06-001",
+   "name": "AJAH PRY.SCHOOLI",
+   "wardCode": "24-08-06",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-06-018",
+   "name": "SANGOTEDO PRY.SCH. IV",
+   "wardCode": "24-08-06",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-07-001",
+   "name": "ADDO PRY.SCH.I",
+   "wardCode": "24-08-07",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-07-007",
+   "name": "BADORE TOWN",
+   "wardCode": "24-08-07",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-08-012",
+   "name": "OKOTIE EBOH",
+   "wardCode": "24-08-08",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-08-029",
+   "name": "OPEN SPACE BY MILITARY HOSPITAL",
+   "wardCode": "24-08-08",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-09-002",
+   "name": "CAMERON ROAD",
+   "wardCode": "24-08-09",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-09-034",
+   "name": "FALOMO POLICE BARRACKS IV",
+   "wardCode": "24-08-09",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-10-004",
+   "name": "OBALENDE PRY.SCH.IV",
+   "wardCode": "24-08-10",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-08-10-025",
+   "name": "AJENIYA STR./OJO ST.",
+   "wardCode": "24-08-10",
+   "lga": "Eti-Osa"
+  },
+  {
+   "code": "24-09-01-001",
+   "name": "PREMISES OF RCM SCH. OKEGUN",
+   "wardCode": "24-09-01",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-01-006",
+   "name": "AT THE JUNCTION OF AJEWOLE ST.IBEJU",
+   "wardCode": "24-09-01",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-02-012",
+   "name": "IN FRONT OF BALOGUN COMPOUND AYETEJU",
+   "wardCode": "24-09-02",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-02-013",
+   "name": "JUNCTION OF ONOSA BOOTHE",
+   "wardCode": "24-09-02",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-03-001",
+   "name": "PREMISES OF RCM SCH., ORIMEDU I",
+   "wardCode": "24-09-03",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-03-007",
+   "name": "PREMISES OF L.G. SCH.AKODO I",
+   "wardCode": "24-09-03",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-04-001",
+   "name": "PREMISES OF C.P.S IBERIKODO",
+   "wardCode": "24-09-04",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-04-006",
+   "name": "PREMISES OF ST. PETER'S SCH. MAGBON ALADE III",
+   "wardCode": "24-09-04",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-05-005",
+   "name": "PREMISES OF F.O.A. SCH.IDADO",
+   "wardCode": "24-09-05",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-05-009",
+   "name": "IN FRONT OF COMMUNITY TOWN HALL SOLU ALADE",
+   "wardCode": "24-09-05",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-06-003",
+   "name": "PREMISES OF L.G. SCH. MOPO IJEBU",
+   "wardCode": "24-09-06",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-06-007",
+   "name": "PREMISES OF RCM AWOYAYAI",
+   "wardCode": "24-09-06",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-07-001",
+   "name": "PREMISES OF L.G. SCH. BOGIJE",
+   "wardCode": "24-09-07",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-07-002",
+   "name": "OPEN SPACE INFRONT OF CHI TOWN SHOPPING COMPLEX SAPATI JUNCTION",
+   "wardCode": "24-09-07",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-08-002",
+   "name": "PREMISES OF R.C.M. LEKKII",
+   "wardCode": "24-09-08",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-08-005",
+   "name": "PREMISES OF ANG.SCH.OSOROKO II",
+   "wardCode": "24-09-08",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-09-001",
+   "name": "PREMISES OF R.C.M. SCH.OKUNRAYE I",
+   "wardCode": "24-09-09",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-09-011",
+   "name": "OPEN SPACE AT MAGBON SEGUN",
+   "wardCode": "24-09-09",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-10-001",
+   "name": "PREMISES OF U.P.E SIRIWON",
+   "wardCode": "24-09-10",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-10-003",
+   "name": "OPEN SPACE IN FRONT OF IFEBULE'S COMPOUND COMPOUND APAKIN",
+   "wardCode": "24-09-10",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-11-001",
+   "name": "PREMISES OF C.P.S OTOLU I",
+   "wardCode": "24-09-11",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-09-11-006",
+   "name": "PREMISES OF LG.SCH.FOLU",
+   "wardCode": "24-09-11",
+   "lga": "Ibeju-Lekki"
+  },
+  {
+   "code": "24-10-01-001",
+   "name": "4, HARUNA STREET, IFAKO",
+   "wardCode": "24-10-01",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-01-009",
+   "name": "9,AINA AJOBO ST. OGBA",
+   "wardCode": "24-10-01",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-02-005",
+   "name": "OPEN SPACE INFRONT AFRICAN CHURCH MODEL COLLEGE IFAKO",
+   "wardCode": "24-10-02",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-02-021",
+   "name": "JUNCTION OF COLLEGE ROAD/IDIAGBON B/STOP",
+   "wardCode": "24-10-02",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-03-002",
+   "name": "ALONG IBARI ST. OPP.ST.THERESA CATHO",
+   "wardCode": "24-10-03",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-03-033",
+   "name": "COKER PRY.SCH.I",
+   "wardCode": "24-10-03",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-04-007",
+   "name": "IJU GRAMMAR SCH.",
+   "wardCode": "24-10-04",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-04-009",
+   "name": "162,IJU ROAD IJU STATION B/STOP",
+   "wardCode": "24-10-04",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-05-001",
+   "name": "IJU STATION PRY.SCH.IJU",
+   "wardCode": "24-10-05",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-05-018",
+   "name": "AT IJU ISHAGA B/STOP ISHAGA",
+   "wardCode": "24-10-05",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-06-008",
+   "name": "OGUNDIMU PRY.SCH.",
+   "wardCode": "24-10-06",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-06-011",
+   "name": "JUNCTION OF BAMIDELE AJITERU/POWERLINE ST IJU",
+   "wardCode": "24-10-06",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-07-005",
+   "name": "STATE HIGH SCH.NEW OKO-OBA",
+   "wardCode": "24-10-07",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-07-008",
+   "name": "JUNCTION OF CHARITY ROAD/OLD ABEOKUTA MOTOR ROAD ABULE EGBA",
+   "wardCode": "24-10-07",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-08-040",
+   "name": "EBENEZER A/C PRY. SCH.",
+   "wardCode": "24-10-08",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-08-121",
+   "name": "11, OLORISADE JUNCTION,AHMADIYA",
+   "wardCode": "24-10-08",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-09-012",
+   "name": "AGBADO IJAIYE PRY. SCH.",
+   "wardCode": "24-10-09",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-09-023",
+   "name": "JUNCTION OF NURENI YUSSUF DRIVE/IFELODUN ST MOSHALASI",
+   "wardCode": "24-10-09",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-10-005",
+   "name": "ALAKUKO COURT HALL",
+   "wardCode": "24-10-10",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-10-016",
+   "name": "ALONG ABULE TUNTUN ROAD,AGBADO I HOUSE SHOBO STREET",
+   "wardCode": "24-10-10",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-11-001",
+   "name": "GBELEYI PRY.SCH.ALAKUKO I",
+   "wardCode": "24-10-11",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-10-11-015",
+   "name": "100 UNITY CLUB ROAD,ALAKUKO",
+   "wardCode": "24-10-11",
+   "lga": "Ifako-Ijaiye"
+  },
+  {
+   "code": "24-11-01-005",
+   "name": "JUNCTION OF ODUYEMI/ARAROMI ST.",
+   "wardCode": "24-11-01",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-01-047",
+   "name": "IN FRONT OF IKEJA LOCAL GOVT,OFFICE",
+   "wardCode": "24-11-01",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-02-021",
+   "name": "ALONG OLALEKE TAIWO ST.II",
+   "wardCode": "24-11-02",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-02-042",
+   "name": "ALONG ISHOLA BELLO STREET",
+   "wardCode": "24-11-02",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-03-029",
+   "name": "OPEN SPACE AT LAWAL ST.",
+   "wardCode": "24-11-03",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-03-074",
+   "name": "IN FRONT OF OLUSOSUN PRY SCHOOL GATE",
+   "wardCode": "24-11-03",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-04-005",
+   "name": "OPP. NO.10 BABAPONLE ST.",
+   "wardCode": "24-11-04",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-04-030",
+   "name": "OPP.NO 6.ONILEKERE STREET.",
+   "wardCode": "24-11-04",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-05-013",
+   "name": "IN FRONT OF NO.11 ATUNWA ST.II",
+   "wardCode": "24-11-05",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-05-078",
+   "name": "OPEN SPACE ATBALOGUN/ORISHE JUNCTION",
+   "wardCode": "24-11-05",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-06-021",
+   "name": "IN FRONT OF OGBA POLICE STATION I",
+   "wardCode": "24-11-06",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-06-031",
+   "name": "WITHIN ESTATE PRY SCH II",
+   "wardCode": "24-11-06",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-07-036",
+   "name": "IN FRONT OF NO.100 AYO ALABI ST.I",
+   "wardCode": "24-11-07",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-07-066",
+   "name": "25 KOKUMO STR/JUNCTION OF AMUDAT",
+   "wardCode": "24-11-07",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-08-009",
+   "name": "COMMUNITY HALL",
+   "wardCode": "24-11-08",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-08-040",
+   "name": "BESIDE CANTONMENT GATE ALONG ADEKUNLE FAJUYI WAY",
+   "wardCode": "24-11-08",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-09-012",
+   "name": "IKEJA HIGH SCHOOL",
+   "wardCode": "24-11-09",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-09-024",
+   "name": "IN FRONT OF NATIONAL DIRECTORATE OF EMPLOYMENT ISAAC JOHN ST",
+   "wardCode": "24-11-09",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-10-006",
+   "name": "OPP.OSHOPPEY PLAZA ALLEN AVENUE",
+   "wardCode": "24-11-10",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-11-10-056",
+   "name": "NO.13 ADEYEMI ADEOYE STREET",
+   "wardCode": "24-11-10",
+   "lga": "Ikeja"
+  },
+  {
+   "code": "24-12-01-020",
+   "name": "JUNCTION OF ALH.Y.OGBARA/SIKIRAT BENSON ST LOWA I",
+   "wardCode": "24-12-01",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-01-052",
+   "name": "UNIT 052 OPPOSITE GRA GRA I GATE",
+   "wardCode": "24-12-01",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-02-001",
+   "name": "JUNCTION OF OGUNFILE/RADEMO ST.IKD",
+   "wardCode": "24-12-02",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-02-004",
+   "name": "IN FRONT OF 21, OLISA ST.IKD.",
+   "wardCode": "24-12-02",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-03-005",
+   "name": "JUNCTION OF FAJEMISIN/KOKORO ABU ST",
+   "wardCode": "24-12-03",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-03-009",
+   "name": "JUNCTION OF AJOKE ODUYEBO ST/SHAMSELDEEN GRAMMAR SCH RD",
+   "wardCode": "24-12-03",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-04-038",
+   "name": "JUNCTION OF ANIBABA/IRESHE RD, IKORODU",
+   "wardCode": "24-12-04",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-04-047",
+   "name": "IN FRONT OF IKORODU CLUB",
+   "wardCode": "24-12-04",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-05-025",
+   "name": "OPPOSITE CONSTRUCTION ONE, AGRIC BUS STOP IKD",
+   "wardCode": "24-12-05",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-05-041",
+   "name": "ANG.PRY.SCHOOL,ISHAWOI",
+   "wardCode": "24-12-05",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-06-003",
+   "name": "ANUWARUL-ISLAM PRY.SCH.IMOTA I",
+   "wardCode": "24-12-06",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-06-006",
+   "name": "L.G. PRY.SCHOOL IMOTA 1",
+   "wardCode": "24-12-06",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-07-005",
+   "name": "ANGLICAN PRY.SCHOOL IMOTA II",
+   "wardCode": "24-12-07",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-07-008",
+   "name": "METHODIST PRY.SCH.IMOTA",
+   "wardCode": "24-12-07",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-08-001",
+   "name": "WITHIN ADAMO VILLAGE",
+   "wardCode": "24-12-08",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-08-006",
+   "name": "AROUND ISIU BUS-STOP",
+   "wardCode": "24-12-08",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-09-009",
+   "name": "ENTRACE OF YEWA RIVER ROAD,IGBOGBO",
+   "wardCode": "24-12-09",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-09-024",
+   "name": "JUNCTION OF AWOBO/ OBAFEMI AWOLOWO WAY",
+   "wardCode": "24-12-09",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-10-007",
+   "name": "U.A.M.C.PRY.SCHOOL,IGBOGBO",
+   "wardCode": "24-12-10",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-10-018",
+   "name": "METH.PRY.SCHOOL,EWU-ELEPE",
+   "wardCode": "24-12-10",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-11-009",
+   "name": "ANGLICAN PRY.SCHOOL, OFFIN II",
+   "wardCode": "24-12-11",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-11-010",
+   "name": "COMMUNITY GRAMMAR SCHOOL BAIYEKU II",
+   "wardCode": "24-12-11",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-12-001",
+   "name": "DAYO ST/IBESHE RD. JUNCTION BENSON ESTATE 1",
+   "wardCode": "24-12-12",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-12-018",
+   "name": "JUNCTION AJOSE KAOLI OLUSANYA",
+   "wardCode": "24-12-12",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-13-004",
+   "name": "IN FRONT OF IJEDE READING ROOM",
+   "wardCode": "24-12-13",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-13-005",
+   "name": "WITHIN IPAKAN VILLAGE",
+   "wardCode": "24-12-13",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-14-002",
+   "name": "IN FRONT OF ABULE EKO TOWN HALL",
+   "wardCode": "24-12-14",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-14-004",
+   "name": "ANWARUL-ISLAM PRY. SCHOOL, IJEDE 1",
+   "wardCode": "24-12-14",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-15-003",
+   "name": "WITHIN OMITORO VILLAGE",
+   "wardCode": "24-12-15",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-15-013",
+   "name": "JUNCTION OF ABUDU IDOWU STREET, IDI IROKO",
+   "wardCode": "24-12-15",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-16-001",
+   "name": "WITHIN AGBEDE AGBAJE VILLAGE",
+   "wardCode": "24-12-16",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-16-009",
+   "name": "COMMUNITY PRY.SCH.ODONLA",
+   "wardCode": "24-12-16",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-17-001",
+   "name": "WITHIN ITAMAGA VILLAGE 1",
+   "wardCode": "24-12-17",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-17-008",
+   "name": "WITHIN ITELE DIGBALOYE VILLAGE",
+   "wardCode": "24-12-17",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-18-012",
+   "name": "ESTATE PRY. SCHOOL. AGBALA II",
+   "wardCode": "24-12-18",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-18-029",
+   "name": "WITHIN OSHIN LADEGA",
+   "wardCode": "24-12-18",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-19-001",
+   "name": "WITHIN MOJODA VILLAGE",
+   "wardCode": "24-12-19",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-12-19-004",
+   "name": "WITHIN LIADI VILLAGE",
+   "wardCode": "24-12-19",
+   "lga": "Ikorodu"
+  },
+  {
+   "code": "24-13-01-034",
+   "name": "OLORUNFUNMI ST. IN FRONT OF HOUSE N",
+   "wardCode": "24-13-01",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-01-067",
+   "name": "MIYAKI STREET, HOUSE 41, OWOROSOKI",
+   "wardCode": "24-13-01",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-02-019",
+   "name": "AJAYI AINA ST. IN FRONT OF HOUSE NO.2",
+   "wardCode": "24-13-02",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-02-035",
+   "name": "SALAWU ONIKOYI ST IN FRONT OF HOUSE",
+   "wardCode": "24-13-02",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-03-009",
+   "name": "JUNCTION OF OYEDELE OGUNNIYI ST./OKU",
+   "wardCode": "24-13-03",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-03-037",
+   "name": "ARAROMI MENDE COMMUNITY CENTRE",
+   "wardCode": "24-13-03",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-04-004",
+   "name": "GBADEBO ST. IN FRONT OF HOUSE NO.16",
+   "wardCode": "24-13-04",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-04-041",
+   "name": "OGUDU GRAMMAR SCH.(BY THE SCHOOL",
+   "wardCode": "24-13-04",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-05-126",
+   "name": "JUNCTION OF ERUKAN ST./DADA AGA ST.",
+   "wardCode": "24-13-05",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-05-165",
+   "name": "21,C.A.C STREET",
+   "wardCode": "24-13-05",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-06-122",
+   "name": "MAIDAN RD HOUSE 28 MILE 12",
+   "wardCode": "24-13-06",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-06-177",
+   "name": "DADA ST HOUSE 42, IKOSI",
+   "wardCode": "24-13-06",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-07-063",
+   "name": "YOMI KUYE/OLOLADE JUNCTION",
+   "wardCode": "24-13-07",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-07-077",
+   "name": "ISHERI NORTH GRA ESTATE GATE",
+   "wardCode": "24-13-07",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-08-001",
+   "name": "AGBOYI PRY.SCHOOLI",
+   "wardCode": "24-13-08",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-08-002",
+   "name": "AGBOYI PRY.SCHOOL II",
+   "wardCode": "24-13-08",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-09-003",
+   "name": "ITA OLOKUN COMPOUND (RIGHT HANDSI",
+   "wardCode": "24-13-09",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-09-004",
+   "name": "ITA OLOKUN COMPOUND (LEFT HANDSIDE",
+   "wardCode": "24-13-09",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-10-015",
+   "name": "JUNCTION OF THOMAS LANIYAN ST./ARIYO",
+   "wardCode": "24-13-10",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-13-10-024",
+   "name": "OTENUBI OGIDAN ST. BETWEEN HOUSE N",
+   "wardCode": "24-13-10",
+   "lga": "Kosofe"
+  },
+  {
+   "code": "24-14-01-001",
+   "name": "ST.JOSEPH CATH.SCH.I",
+   "wardCode": "24-14-01",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-01-003",
+   "name": "OLOWOGBOWO METH.SCH.I",
+   "wardCode": "24-14-01",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-02-003",
+   "name": "ST.PAUL'S SCH.,BREADFRUIT I",
+   "wardCode": "24-14-02",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-02-006",
+   "name": "BREADFRUIT/GARBER ST.",
+   "wardCode": "24-14-02",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-03-001",
+   "name": "ANSAR UL-DEEN SCH. ALAKORO",
+   "wardCode": "24-14-03",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-03-011",
+   "name": "JOHN ST./OKE ARIN HEALTH CENTRE",
+   "wardCode": "24-14-03",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-04-001",
+   "name": "HOLY TRINITY SCH.E/ERO I",
+   "wardCode": "24-14-04",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-04-014",
+   "name": "FRONT OF ASHOGBON PALACE AGODOKO",
+   "wardCode": "24-14-04",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-05-002",
+   "name": "PALM1 CHURCH/AGARAWU JUNCTION",
+   "wardCode": "24-14-05",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-05-013",
+   "name": "AGARAWU/IBOMO JUNCTION",
+   "wardCode": "24-14-05",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-06-009",
+   "name": "PASHI ST.I",
+   "wardCode": "24-14-06",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-06-011",
+   "name": "OBADINA/ST JOHN JUNCTION",
+   "wardCode": "24-14-06",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-07-004",
+   "name": "OJA OBA HEALTH CENTRE OJA OBA",
+   "wardCode": "24-14-07",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-07-009",
+   "name": "OPEN SPACE AT ERELU SQUARE I",
+   "wardCode": "24-14-07",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-08-003",
+   "name": "KING ADO HIGH SCH.I",
+   "wardCode": "24-14-08",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-08-021",
+   "name": "IRON MARKET PELEWURA ANNEX BY ADE",
+   "wardCode": "24-14-08",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-09-001",
+   "name": "ST.JOHN SCH.AROLOYA I",
+   "wardCode": "24-14-09",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-09-005",
+   "name": "AROLOYA/OJO GIWA ST.",
+   "wardCode": "24-14-09",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-10-001",
+   "name": "BAMGBOSE/KINGS ST.JUNCTION",
+   "wardCode": "24-14-10",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-10-002",
+   "name": "OPEN SPACE AT ALLI/BAMGBOSE",
+   "wardCode": "24-14-10",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-11-005",
+   "name": "AHMADIYA PRY. SCH. OLUSHI II",
+   "wardCode": "24-14-11",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-11-006",
+   "name": "CHRIST CHURCH CATH.SCH.BROAD ST. ODUNLAMI LANE I",
+   "wardCode": "24-14-11",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-12-001",
+   "name": "METHODIST BOYS HIGH SCH.BROAD ST.",
+   "wardCode": "24-14-12",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-12-002",
+   "name": "HOLY CROSS CATH.SCHOOL",
+   "wardCode": "24-14-12",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-13-002",
+   "name": "OLD AROLOYA/IDUMAGBO ST.",
+   "wardCode": "24-14-13",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-13-003",
+   "name": "A/ADELE RD./ODUNFA ST.I",
+   "wardCode": "24-14-13",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-14-014",
+   "name": "TOKUNBO/ANDREW JUNCTION",
+   "wardCode": "24-14-14",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-14-015",
+   "name": "FRONT OF 22 JOSEPH ST.BY IRON GATE",
+   "wardCode": "24-14-14",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-15-006",
+   "name": "A/ADELE RD./ST. STEPHEN WAEC I",
+   "wardCode": "24-14-15",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-15-014",
+   "name": "TOKUNBO/OMIDIDUN JUNCTION",
+   "wardCode": "24-14-15",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-16-001",
+   "name": "EREKO METH. SCH. BECKLEY 1",
+   "wardCode": "24-14-16",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-16-002",
+   "name": "17/27 MOLONEY STR OPP GTBANK",
+   "wardCode": "24-14-16",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-17-014",
+   "name": "OPPOSITE UNION BANK LEWIS STR",
+   "wardCode": "24-14-17",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-17-018",
+   "name": "25 FORESYTHE STR",
+   "wardCode": "24-14-17",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-18-007",
+   "name": "BEECROFT/GAMBARI JUNCTION",
+   "wardCode": "24-14-18",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-18-024",
+   "name": "OPEN SPACE BY PHASE IV GATE II",
+   "wardCode": "24-14-18",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-19-020",
+   "name": "JAMATUL ISLAMIYA SCH.PATEY",
+   "wardCode": "24-14-19",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-14-19-032",
+   "name": "SIMPSON STR. BUS STOP OPPOSITE TOTAL FILLING STATION SURA",
+   "wardCode": "24-14-19",
+   "lga": "Lagos Island"
+  },
+  {
+   "code": "24-15-01-005",
+   "name": "AKINLOLU ST. (OPP.HOUSE 10)",
+   "wardCode": "24-15-01",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-01-012",
+   "name": "OMIDIJI ST./OGUNDIMU ST.II",
+   "wardCode": "24-15-01",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-02-004",
+   "name": "U.M.C. (ELEJA PRY. SCH.)",
+   "wardCode": "24-15-02",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-02-024",
+   "name": "DESALU ST. (OPP. HOUSE 17)",
+   "wardCode": "24-15-02",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-03-001",
+   "name": "IPONRI GRAM. SCH.",
+   "wardCode": "24-15-03",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-03-018",
+   "name": "JUNCTION OF OKEOLU/MOSHALASHI ST.",
+   "wardCode": "24-15-03",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-04-010",
+   "name": "JUNCTION OF APPOLO ST./BALE ST.",
+   "wardCode": "24-15-04",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-04-021",
+   "name": "MAKOKO ANGLICAN PRY.SCH.",
+   "wardCode": "24-15-04",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-05-022",
+   "name": "OKE-ODO HIGH SCH (S.S.S. COMP)",
+   "wardCode": "24-15-05",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-05-035",
+   "name": "APOSTOLIC CHURCH PRY.SCH.I",
+   "wardCode": "24-15-05",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-06-008",
+   "name": "ST.JUDE'S PRY.SCH.I",
+   "wardCode": "24-15-06",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-06-011",
+   "name": "LAGOS ST.AFRICAN CHURCH PRY. SCH.",
+   "wardCode": "24-15-06",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-07-024",
+   "name": "A.U.D.PRY.SCH.OSHOLAKE ST.I",
+   "wardCode": "24-15-07",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-07-026",
+   "name": "OSHOLAKE ST (BY HOUSE 52) I",
+   "wardCode": "24-15-07",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-08-026",
+   "name": "ENTRANCE OF ONITIRI COMP.",
+   "wardCode": "24-15-08",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-08-037",
+   "name": "ELETU ODIBO HIGH SCHOOL.",
+   "wardCode": "24-15-08",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-09-009",
+   "name": "ST.AGNES PRY.SCH.",
+   "wardCode": "24-15-09",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-09-025",
+   "name": "JUNCTION OF EDUN/MOLEYE ST.II",
+   "wardCode": "24-15-09",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-10-007",
+   "name": "FAZIL-OMAR HIGH SCH.I",
+   "wardCode": "24-15-10",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-10-046",
+   "name": "AJOKE STREET (HOUSE 16",
+   "wardCode": "24-15-10",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-11-002",
+   "name": "ALL SAINTS ANG. PRY. SCH.",
+   "wardCode": "24-15-11",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-15-11-025",
+   "name": "OPP.BACK OF MYHOUNG GATE",
+   "wardCode": "24-15-11",
+   "lga": "Lagos Mainland"
+  },
+  {
+   "code": "24-16-01-020",
+   "name": "4, EUBA ST.",
+   "wardCode": "24-16-01",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-01-023",
+   "name": "KAJOLA HEALTH CENTRE",
+   "wardCode": "24-16-01",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-02-002",
+   "name": "50, OGUNMOKUN ST.",
+   "wardCode": "24-16-02",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-02-010",
+   "name": "10,AWOYEJO ST.",
+   "wardCode": "24-16-02",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-03-014",
+   "name": "MUSLIM MISSION PRY. SCH.",
+   "wardCode": "24-16-03",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-03-025",
+   "name": "14, DADA IYALODE ST.",
+   "wardCode": "24-16-03",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-04-010",
+   "name": "8, MACAULAY ST.",
+   "wardCode": "24-16-04",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-04-022",
+   "name": "12, SADARE ST.",
+   "wardCode": "24-16-04",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-05-042",
+   "name": "KOSSY BETHEL PRY.SCH.I",
+   "wardCode": "24-16-05",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-05-061",
+   "name": "EGBEYEMI/COKER JUNCTION",
+   "wardCode": "24-16-05",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-06-015",
+   "name": "15, DAMENGORO ST.",
+   "wardCode": "24-16-06",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-06-022",
+   "name": "OLATEJU/MUSTAPHA JUNCTION",
+   "wardCode": "24-16-06",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-07-014",
+   "name": "19, MATANMI ST.I",
+   "wardCode": "24-16-07",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-07-039",
+   "name": "13, MAJOLATE ST.",
+   "wardCode": "24-16-07",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-08-018",
+   "name": "9,ANIPELE ST.",
+   "wardCode": "24-16-08",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-08-049",
+   "name": "26, OLUFUNMILAYO ST.",
+   "wardCode": "24-16-08",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-09-037",
+   "name": "3, ADETULA ST.",
+   "wardCode": "24-16-09",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-09-051",
+   "name": "23, SOTINOYE ST.",
+   "wardCode": "24-16-09",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-10-032",
+   "name": "11, OLAJIDE ST.",
+   "wardCode": "24-16-10",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-10-071",
+   "name": "ARAROMI PRY.SCH.I",
+   "wardCode": "24-16-10",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-11-050",
+   "name": "23,ADEYEMI ST.",
+   "wardCode": "24-16-11",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-11-056",
+   "name": "OGUNGBAIYE/IDI ARABA JUNCTION",
+   "wardCode": "24-16-11",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-12-034",
+   "name": "3, OJERINDE ST.",
+   "wardCode": "24-16-12",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-12-060",
+   "name": "OLANIYI/REV. ASEKUN LANE",
+   "wardCode": "24-16-12",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-13-066",
+   "name": "25, AMODU ST.",
+   "wardCode": "24-16-13",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-13-094",
+   "name": "10,IGUN ST.",
+   "wardCode": "24-16-13",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-14-004",
+   "name": "OBA NLE ARO CRESCENT I",
+   "wardCode": "24-16-14",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-16-14-016",
+   "name": "BISHOP ST.",
+   "wardCode": "24-16-14",
+   "lga": "Mushin"
+  },
+  {
+   "code": "24-17-01-044",
+   "name": "10 IBRAHIM ST.OJO TOWN",
+   "wardCode": "24-17-01",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-01-090",
+   "name": "OPEN SPACE INFRONT OF 2 MAPOWU ST.",
+   "wardCode": "24-17-01",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-02-011",
+   "name": "OPEN SPACE AT AGO HAUSA BEHIND MOSQUE OKOKO",
+   "wardCode": "24-17-02",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-02-012",
+   "name": "AGO ANAGO ST. OPEN SPACE. OKOKO",
+   "wardCode": "24-17-02",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-03-049",
+   "name": "OPEN SPACE AT THE JUNCTION OF AJAKAIYE ST AFRO",
+   "wardCode": "24-17-03",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-03-055",
+   "name": "OPEN SPACE AT THE JUNCTION OF MABAMU",
+   "wardCode": "24-17-03",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-04-008",
+   "name": "GOVT.SEC.SCHL. IJANIKIN",
+   "wardCode": "24-17-04",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-04-020",
+   "name": "OPEN SEC.AT PALACE FRONTAGE IJANIKIN",
+   "wardCode": "24-17-04",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-05-002",
+   "name": "LA PRY SCHL. IBA TOWN 1",
+   "wardCode": "24-17-05",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-05-023",
+   "name": "ISASHI TOWN SQUARE",
+   "wardCode": "24-17-05",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-06-004",
+   "name": "LA PRY SCHL ERA SIDE1",
+   "wardCode": "24-17-06",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-06-005",
+   "name": "LA PRY SCHL ILOGBO SIDE A",
+   "wardCode": "24-17-06",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-07-002",
+   "name": "OSOLU SEC SCH,IREWE II",
+   "wardCode": "24-17-07",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-07-006",
+   "name": "OPEN SPACE WITHIN EREKUN VILLAGE",
+   "wardCode": "24-17-07",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-08-002",
+   "name": "COMMUNITY HALL IBODE",
+   "wardCode": "24-17-08",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-08-007",
+   "name": "ST.FRANCIS PRY SCHL IGBO OJA",
+   "wardCode": "24-17-08",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-09-001",
+   "name": "COMMUNITY TOWN HALL,ILEMBA-AWOR",
+   "wardCode": "24-17-09",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-09-007",
+   "name": "LA PRY SCHL ETEGBIN SIDE I",
+   "wardCode": "24-17-09",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-10-004",
+   "name": "OPEN SPACE AT OJOTA VILLAGE",
+   "wardCode": "24-17-10",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-10-005",
+   "name": "OPEN SPACE AT ST PHILIP PRY SCHL.ESE O",
+   "wardCode": "24-17-10",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-11-029",
+   "name": "NO 2 CHURCH ST.SABO",
+   "wardCode": "24-17-11",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-17-11-093",
+   "name": "OPEN SPACE AT DARAMOLA CRESCENT SA",
+   "wardCode": "24-17-11",
+   "lga": "Ojo"
+  },
+  {
+   "code": "24-18-01-010",
+   "name": "JUNCTIONN OF ADEYEMI ST./AROWOJOBE S",
+   "wardCode": "24-18-01",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-01-092",
+   "name": "9,AJIBULU STREET",
+   "wardCode": "24-18-01",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-02-087",
+   "name": "5, INASA STREET, OSHODI",
+   "wardCode": "24-18-02",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-02-104",
+   "name": "AFARIOGUN PRY SCH. OSHODI, (33 AFARIOGUN STR OSHODI)",
+   "wardCode": "24-18-02",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-03-029",
+   "name": "A.U.D.PRY.SCH.AKINBAIYE ST.",
+   "wardCode": "24-18-03",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-03-034",
+   "name": "IGOKE COMPOUND ISOLO II",
+   "wardCode": "24-18-03",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-04-001",
+   "name": "AJAO ESTATE PRY.SCHOOLI",
+   "wardCode": "24-18-04",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-04-016",
+   "name": "JUNCTION OF SERIKI ABASS/OSOLO WAY I",
+   "wardCode": "24-18-04",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-05-033",
+   "name": "ILASAMAJA HEALTH CENTRE OGUNBOWALE ST I",
+   "wardCode": "24-18-05",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-05-035",
+   "name": "JUNCTION OF OGUNBOWALE/SALAWU STREET I",
+   "wardCode": "24-18-05",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-06-031",
+   "name": "BOOTH AT NO.18 BRANCO ST.MAFOLUKU",
+   "wardCode": "24-18-06",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-06-032",
+   "name": "AT 46 BRANCO ST.MAFOLUKU",
+   "wardCode": "24-18-06",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-07-004",
+   "name": "BY THE JUNCTION OF OLORI ST./JULIUS SO",
+   "wardCode": "24-18-07",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-07-011",
+   "name": "AT 14 SIMBI ST.SOGUNLE",
+   "wardCode": "24-18-07",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-08-004",
+   "name": "JUNCTION OF AJISEGIRI/JIMMY ST.",
+   "wardCode": "24-18-08",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-09-013",
+   "name": "7, ALLI DADA ST.",
+   "wardCode": "24-18-09",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-09-043",
+   "name": "10, ADEYEMI KUFORIJI CRESCENT OFF MIL",
+   "wardCode": "24-18-09",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-10-016",
+   "name": "JUNCTION OF BALE ADEBAJO/BALOGUN S",
+   "wardCode": "24-18-10",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-10-019",
+   "name": "JUNCTION OF JOSEPH TONADE/GBELEYI S",
+   "wardCode": "24-18-10",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-11-048",
+   "name": "6, OROLE ST.",
+   "wardCode": "24-18-11",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-18-11-068",
+   "name": "JUNCTION OF AGBEDE/MORINATU ST.",
+   "wardCode": "24-18-11",
+   "lga": "Oshodi-Isolo"
+  },
+  {
+   "code": "24-19-01-001",
+   "name": "SANUSI STR BETWEEN HOUSE 18 AND 20",
+   "wardCode": "24-19-01",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-01-017",
+   "name": "SHIPEOLU STREET IN FRONT OF HOUSE NO",
+   "wardCode": "24-19-01",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-02-003",
+   "name": "WRIGHT MEMORIAL PRY SCHOOL EMMAN",
+   "wardCode": "24-19-02",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-02-022",
+   "name": "AKEJU STREET BETWEEN HOUSE 20/22",
+   "wardCode": "24-19-02",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-03-001",
+   "name": "DAILEY STREET IN FRONT OF HOUSE 2",
+   "wardCode": "24-19-03",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-03-012",
+   "name": "ODUNLADE PRY SCHOOL ODUNLADE STRE",
+   "wardCode": "24-19-03",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-04-012",
+   "name": "OKESUNA STREET FRONT OF OLUWALOGB",
+   "wardCode": "24-19-04",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-04-021",
+   "name": "MARKET STREET IN FRONT OF HOUSE BAJ",
+   "wardCode": "24-19-04",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-05-031",
+   "name": "KUSA STREET IN FRONT OF HOUSE 31",
+   "wardCode": "24-19-05",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-05-040",
+   "name": "OMO ALADE ALAFIA STR HOUSE 33",
+   "wardCode": "24-19-05",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-06-012",
+   "name": "SOYINKA STREET/FETUGA STR JUNCTION II",
+   "wardCode": "24-19-06",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-06-037",
+   "name": "ONIPE STREET IN FRONT OF HOUSE 16",
+   "wardCode": "24-19-06",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-07-011",
+   "name": "ORIDAMI STREET/OYENUGA STR JUNCTION",
+   "wardCode": "24-19-07",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-07-044",
+   "name": "ILAJE ROAD IN FRONT OF HOUSE NO 80",
+   "wardCode": "24-19-07",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-08-015",
+   "name": "OGATIMIRIN STREET IN FRONT OF HOUSE 10",
+   "wardCode": "24-19-08",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-08-016",
+   "name": "ABDULAHI STREET/AYODELE STR JUNCTION I",
+   "wardCode": "24-19-08",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-09-003",
+   "name": "OLUWADARE STR IN FRONT OF HOUSE 23",
+   "wardCode": "24-19-09",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-09-036",
+   "name": "ADENUGA KAJERO STR/OJO STR JUNCTION",
+   "wardCode": "24-19-09",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-10-021",
+   "name": "SOMOLU LG LIBRARY II",
+   "wardCode": "24-19-10",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-10-038",
+   "name": "MUTAIRU STREET IN FRONT OF HOUSE NO 15",
+   "wardCode": "24-19-10",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-11-008",
+   "name": "SOGBAMU STR BETWEEN HOUSE 38 AND 40",
+   "wardCode": "24-19-11",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-11-021",
+   "name": "ASIMOWU STR IN FRONT OF HOUSE NO 12",
+   "wardCode": "24-19-11",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-12-011",
+   "name": "OLANREWAJU STR FRONT OF HOUSE NO 4",
+   "wardCode": "24-19-12",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-19-12-053",
+   "name": "BADEJO STR IN FRONT OF HOUSE NO 14",
+   "wardCode": "24-19-12",
+   "lga": "Shomolu"
+  },
+  {
+   "code": "24-20-01-004",
+   "name": "ALAGBA ST. BY HOUSE NO.30",
+   "wardCode": "24-20-01",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-01-068",
+   "name": "JUNCTION OF TOKOSI ST./LASISI GIWA ST I",
+   "wardCode": "24-20-01",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-02-024",
+   "name": "FEHINTOLA ST. BY HOUSE NO.35",
+   "wardCode": "24-20-02",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-02-035",
+   "name": "ENITAN PRY.SCH.I",
+   "wardCode": "24-20-02",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-03-001",
+   "name": "JUNCTION OF SULAIMON ST./TENIOLA ST",
+   "wardCode": "24-20-03",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-03-057",
+   "name": "ANIMASHAUN PRIMARY SCHOOL",
+   "wardCode": "24-20-03",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-04-011",
+   "name": "SHAMSIDEEN PRIMARY SCHOOL II",
+   "wardCode": "24-20-04",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-04-032",
+   "name": "ANGLICAN GIRLS PRIMARY SCH.AYILARA II",
+   "wardCode": "24-20-04",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-05-004",
+   "name": "MODELE ST.BY HOUSE NO.34",
+   "wardCode": "24-20-05",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-05-033",
+   "name": "OUR LADY OF LOURDES PRY.SCH.CLEGG ST",
+   "wardCode": "24-20-05",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-06-037",
+   "name": "ARALILE ST. DOWN JUNCTION BY TRANSFORMER",
+   "wardCode": "24-20-06",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-06-042",
+   "name": "AKERELE EXTENTION 2 IN FRONT OF HOUSE 175C",
+   "wardCode": "24-20-06",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-07-019",
+   "name": "JUNCTION OF RABIATU THOMPSON CRESCENT AKERELE ROAD",
+   "wardCode": "24-20-07",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-07-057",
+   "name": "SPACE BETWEEN BLOCK 13A AND 13B ALHAJI MASHA ROAD",
+   "wardCode": "24-20-07",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-08-028",
+   "name": "JUNCTION OF RASAQ BALOGUN ST./CHIEF ONITANA ST I",
+   "wardCode": "24-20-08",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-08-032",
+   "name": "IN FRONT OF HOUSE NO.12 ADELABU ST",
+   "wardCode": "24-20-08",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-09-025",
+   "name": "OF AIBU/AMOSU ST. BY HOUSE NO 3",
+   "wardCode": "24-20-09",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-09-031",
+   "name": "ESTATE HIGH SCHOOL.",
+   "wardCode": "24-20-09",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-10-006",
+   "name": "NIHINLOLAWA ST. BY HOUSE NO.301",
+   "wardCode": "24-20-10",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-10-021",
+   "name": "COKER COMPOUND BY HOUSE NO.221",
+   "wardCode": "24-20-10",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-11-020",
+   "name": "OGUNMUYIWA ST. BY HOUSE NO,40",
+   "wardCode": "24-20-11",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-11-053",
+   "name": "JUNCTION OF ALHAJI MAKANJUOLA ST./ASHABI SHONIYI ST",
+   "wardCode": "24-20-11",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-12-037",
+   "name": "ALHAJI MUNIRU BARUWA ST. BY HOUSE NO 20",
+   "wardCode": "24-20-12",
+   "lga": "Surulere"
+  },
+  {
+   "code": "24-20-12-056",
+   "name": "AGBENLA ST. BY THE JUNCTION OF TEMIDIRE STI",
+   "wardCode": "24-20-12",
+   "lga": "Surulere"
+  }
+ ]
+}

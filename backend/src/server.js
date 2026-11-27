@@ -4,11 +4,14 @@ import { connectDatabase, disconnectDatabase, isMemoryDb } from './config/db.js'
 import { createApp } from './app.js';
 import { initSockets } from './sockets/index.js';
 import { ensureLgas, seedDemoData } from './seeders/seed.js';
+import { ensureInecGeography } from './seeders/inecGeography.js';
 import { User } from './models/index.js';
 
 async function start() {
   await connectDatabase();
   await ensureLgas();
+  // Verified INEC wards and polling units (idempotent; never overwrites existing records).
+  await ensureInecGeography();
   // Seed demonstration data on first boot for in-memory databases, or when explicitly requested.
   if ((isMemoryDb() || env.SEED_DEMO_ON_START) && env.DEMO_MODE && !(await User.exists({ isDemo: true }))) {
     const summary = await seedDemoData();
