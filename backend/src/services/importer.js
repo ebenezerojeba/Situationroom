@@ -113,7 +113,6 @@ export async function analyse(type, rawRows) {
   if (type === 'wards') {
     const wards = await Ward.find().select('code lga name').lean();
     const codes = new Set(wards.map((w) => norm(w.code)));
-    const pairs = new Set(wards.map((w) => `${w.lga}|${norm(w.name)}`));
     for (const [i, raw] of rawRows.entries()) {
       const d = canonicalise(raw, ['lga', 'wardName', 'wardCode']);
       const errors = [];
@@ -123,7 +122,8 @@ export async function analyse(type, rawRows) {
       if (!d.wardName) errors.push('Ward name is required');
       if (!d.wardCode) errors.push('Ward code is required');
       d.lgaId = lga?._id;
-      push(i + 2, d, errors, norm(d.wardCode), codes.has(norm(d.wardCode)) || (lga && pairs.has(`${lga._id}|${norm(d.wardName)}`)));
+      // Wards are identified by code; names may legitimately repeat within an LGA.
+      push(i + 2, d, errors, norm(d.wardCode), codes.has(norm(d.wardCode)));
     }
     return result;
   }

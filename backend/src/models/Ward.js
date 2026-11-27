@@ -10,6 +10,8 @@ const wardSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
-wardSchema.index({ lga: 1, name: 1 }, { unique: true });
+// Ward identity is the INEC ward code. Names are not unique: the INEC list itself has two wards
+// in Ifako-Ijaiye (24-10-09, 24-10-10) with the same name.
+wardSchema.index({ lga: 1, name: 1 });
 
 export default mongoose.model('Ward', wardSchema);

@@ -18,6 +18,8 @@ export async function ensureInecGeography({ log = console.log } = {}) {
     log('[inec] dataset not found; skipping INEC geography');
     return { wards: 0, pollingUnits: 0 };
   }
+  // Bring ward indexes in line with the schema (drops the former unique lga+name index on existing databases).
+  await Ward.syncIndexes();
   const data = JSON.parse(fs.readFileSync(INEC_DATASET, 'utf8'));
   const lgas = await LGA.find().lean();
   const lgaByName = Object.fromEntries(lgas.map((l) => [l.name, l]));

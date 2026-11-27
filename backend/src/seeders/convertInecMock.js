@@ -74,7 +74,10 @@ async function main() {
     const lga = LAGOS_LGAS[Number(code.slice(3, 5)) - 1].name;
     return { code, name: sorted[0][0], lga };
   });
-  const wardName = Object.fromEntries(wards.map((w) => [w.code, w.name]));
+  // Different ward codes sharing one name within an LGA (kept as separate wards, identified by code).
+  const nameGroups = {};
+  for (const w of wards) (nameGroups[`${w.lga}|${w.name.toUpperCase()}`] ||= []).push(w.code);
+  const sharedNames = Object.entries(nameGroups).filter(([, codes]) => codes.length > 1).map(([k, codes]) => `${k.split('|')[0]}: "${k.split('|')[1]}" is used by wards ${codes.join(' and ')} — kept as separate wards, distinguished by INEC code`);
   const pollingUnits = units.map((u) => ({ code: u.code, name: u.name, wardCode: u.wardCode, lga: u.lga }));
 
   const dupes = pollingUnits.filter((p, i) => pollingUnits.findIndex((q) => q.code === p.code) !== i);
@@ -114,6 +117,10 @@ async function main() {
       'Wards are identified by INEC ward code. Where the source spells a ward differently across rows, the most frequent spelling was used:',
       '',
       ...(wardConflicts.length ? wardConflicts.map((c) => `- ${c}`) : ['- None']),
+      '',
+      '## Different wards sharing a name',
+      '',
+      ...(sharedNames.length ? sharedNames.map((c) => `- ${c}`) : ['- None']),
       '',
       '## Coverage by LGA',
       '',
