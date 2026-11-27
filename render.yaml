@@ -22,3 +22,6 @@ services:
         value: "12"
       - key: DEMO_MODE
         value: "true"
+      # Seeds the demonstration dataset on first boot if none exists. Safe to leave on: it never reseeds.
+      - key: SEED_DEMO_ON_START
+        value: "true"

@@ -9,10 +9,10 @@ import { User } from './models/index.js';
 async function start() {
   await connectDatabase();
   await ensureLgas();
-  // In-memory development databases start empty: seed them automatically.
-  if (isMemoryDb() && env.DEMO_MODE && !(await User.exists({ isDemo: true }))) {
+  // Seed demonstration data on first boot for in-memory databases, or when explicitly requested.
+  if ((isMemoryDb() || env.SEED_DEMO_ON_START) && env.DEMO_MODE && !(await User.exists({ isDemo: true }))) {
     const summary = await seedDemoData();
-    console.log('[seed] In-memory demonstration data seeded:', summary);
+    console.log('[seed] Demonstration data seeded on start:', summary);
   }
 
   const app = createApp();

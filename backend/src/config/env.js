@@ -13,6 +13,11 @@ const schema = z.object({
     .string()
     .optional()
     .transform((v) => v === undefined || v === 'true'),
+  // Seeds demonstration data on boot when none exists (useful on hosts without a shell). Requires DEMO_MODE.
+  SEED_DEMO_ON_START: z
+    .string()
+    .optional()
+    .transform((v) => v === 'true'),
 });
 
 const parsed = schema.safeParse(process.env);
