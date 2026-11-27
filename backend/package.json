@@ -13,7 +13,8 @@
     "start": "node src/server.js",
     "seed": "node src/seeders/run.js",
     "seed:reset": "node src/seeders/run.js --reset",
-    "test:e2e": "node tests/e2e.js"
+    "test:e2e": "node tests/e2e.js",
+    "create-admin": "node src/seeders/createAdmin.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
