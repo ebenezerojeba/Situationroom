@@ -22,6 +22,12 @@ services:
         sync: false
       - key: BCRYPT_SALT_ROUNDS
         value: "12"
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_NAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
       - key: DEMO_MODE
         value: "true"
       # Seeds the demonstration dataset on first boot if none exists. Safe to leave on: it never reseeds.

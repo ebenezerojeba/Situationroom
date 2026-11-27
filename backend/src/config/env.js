@@ -13,6 +13,14 @@ const schema = z.object({
     .string()
     .optional()
     .transform((v) => v === undefined || v === 'true'),
+  // Bootstrap Super Admin, created on start only if no account with this email exists.
+  ADMIN_EMAIL: z.string().trim().email().optional().or(z.literal('').transform(() => undefined)),
+  ADMIN_NAME: z.string().trim().min(3).max(120).optional().or(z.literal('').transform(() => undefined)),
+  ADMIN_PASSWORD: z
+    .string()
+    .min(12, 'ADMIN_PASSWORD must be at least 12 characters')
+    .optional()
+    .or(z.literal('').transform(() => undefined)),
   // Seeds demonstration data on boot when none exists (useful on hosts without a shell). Requires DEMO_MODE.
   SEED_DEMO_ON_START: z
     .string()
@@ -33,6 +41,11 @@ if (!parsed.success) {
 const env = parsed.data;
 if (env.NODE_ENV === 'production' && env.MONGODB_URI === 'memory') {
   console.error('[config] MONGODB_URI=memory is not permitted in production.');
+  process.exit(1);
+}
+
+if (env.ADMIN_EMAIL && !env.ADMIN_PASSWORD) {
+  console.error('[config] ADMIN_EMAIL is set but ADMIN_PASSWORD is missing.');
   process.exit(1);
 }
 

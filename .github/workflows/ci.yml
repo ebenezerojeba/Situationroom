@@ -36,6 +36,12 @@ jobs:
         run: npm ci
         working-directory: backend
 
+      - name: Data migration and demo-cleanup checks
+        working-directory: backend
+        run: |
+          node tests/migration-check.js
+          node tests/demo-cleanup-check.js
+
       - name: Start API (in-memory MongoDB, demo data)
         working-directory: backend
         run: |

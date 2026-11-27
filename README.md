@@ -280,7 +280,8 @@ Assigned supervisors can always update incidents assigned to them.
    - `MONGODB_URI`: your Atlas URI.
    - `JWT_SECRET`: 48 or more random bytes, hex-encoded.
    - `CLIENT_URL`: your Vercel URL, for example `https://apc-lagos-sr.vercel.app`.
-4. Set `DEMO_MODE=false` for live operations. Seed with `--lgas-only` and import verified data.
+4. Set `ADMIN_EMAIL`, `ADMIN_NAME` and `ADMIN_PASSWORD` (12+ characters). On start, the server creates this first Super Admin if no account with that email exists; it never modifies an existing account. Change the password after first sign-in, then create other users from User Management.
+5. Set `DEMO_MODE=false` for live operations (the INEC wards and polling units load automatically).
 5. Socket.IO works over Render's WebSocket support with no extra configuration.
 
 ### Frontend on Vercel
